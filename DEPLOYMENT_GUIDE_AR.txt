@@ -1,0 +1,32 @@
+دليل رفع الموقع الكامل إلى GitHub Pages
+
+قبل الرفع
+1) نزّل ملف AAFIYA_Complete_Site_5_Platforms.zip وفك ضغطه على جهازك.
+2) افتح المجلد الناتج AAFIYA_Complete_Site.
+3) تأكد أن index.html وملفات المنصات الخمسة ظاهرة مباشرة داخل المجلد نفسه، وليست داخل مجلد فرعي إضافي.
+
+الرفع عبر موقع GitHub
+1) افتح المستودع: https://github.com/saeedakandiil-glitch/Aafiya
+2) اختر فرع Aafiya من قائمة الفروع.
+3) اضغط Add file ثم Upload files.
+4) اسحب جميع الملفات الموجودة داخل مجلد AAFIYA_Complete_Site إلى منطقة الرفع. لا تسحب مجلد AAFIYA_Complete_Site نفسه؛ اسحب محتوياته.
+5) إذا ظهرت رسالة استبدال لملف موجود، اسمح باستبدال index.html والملفات ذات الأسماء نفسها بالنسخ الموجودة في هذه الحزمة.
+6) راجع قائمة الملفات قبل الحفظ، ثم اكتب رسالة مثل: Publish AAFIYA five-platform website.
+7) اضغط Commit changes.
+
+بعد الرفع
+- افتح الصفحة الرئيسية: https://saeedakandiil-glitch.github.io/Aafiya/
+- تأكد أن عدد البطاقات خمس.
+- اختبر كل بطاقة، خصوصًا «عافية في العلاقات».
+- افتح أيضًا الروابط المباشرة التالية:
+  https://saeedakandiil-glitch.github.io/Aafiya/Aafiya_Family_v2_0.html
+  https://saeedakandiil-glitch.github.io/Aafiya/Aafiya_Mental_Wellbeing_v2_8.html
+  https://saeedakandiil-glitch.github.io/Aafiya/Aafiya_Recovery_V5.html
+  https://saeedakandiil-glitch.github.io/Aafiya/Aafiya_BPD_Encyclopedia.html
+  https://saeedakandiil-glitch.github.io/Aafiya/Aafiya_Relationships_V1_0.html
+
+مهم
+- لا تحذف الملفات الأربعة الأصلية من المستودع؛ هذه الحزمة تتضمن نسخها لتسهيل توحيد الرفع.
+- ارفع الملفات إلى جذر الفرع Aafiya الذي ينشر الموقع الحالي.
+- لو إعداد GitHub Pages مضبوط على فرع أو مجلد مختلف، لا تغيّر الإعداد عشوائيًا؛ تأكد أولًا من Settings ثم Pages.
+- قد يحتاج التحديث بضع دقائق ليظهر. بعد النشر، جرّب تحديث الصفحة تحديثًا كاملًا أو فتحها في نافذة خاصة.
