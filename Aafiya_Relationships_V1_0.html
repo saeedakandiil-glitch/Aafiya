@@ -1,0 +1,727 @@
+<!doctype html>
+<!--
+  AAFIYA | عافية في العلاقات
+  Founder, Project Owner & Developer: Saeed Ahmed Saeed
+  Copyright © 2026 Saeed Ahmed Saeed. All Rights Reserved.
+  Standalone, offline-first educational self-reflection tool.
+  This tool is not a validated psychometric instrument, a diagnosis, or a substitute for professional care.
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#214d40">
+<meta name="description" content="عافية في العلاقات: مساحة عربية لفهم الأمان والتواصل والتوافق والاستعداد للإصلاح في التعارف والخطوبة والزواج.">
+<meta name="application-name" content="AAFIYA | عافية">
+<meta name="author" content="Saeed Ahmed Saeed">
+<meta name="copyright" content="© 2026 Saeed Ahmed Saeed. All Rights Reserved.">
+<title>عافية في العلاقات | افهم علاقتك واختر بوعي</title>
+<style>
+:root{--ink:#213b33;--muted:#697b72;--deep:#173f35;--green:#285b49;--green2:#3f7c62;--sage:#e3ecdf;--paper:#f5f2e9;--surface:#fffdf8;--line:#dce3d8;--copper:#ad8655;--red:#a82e38;--redbg:#fff0ef;--amber:#8b6425;--amberbg:#fbf4e7;--blue:#3d7182;--bluebg:#eaf3f5;--shadow:0 18px 50px rgba(33,59,51,.09);--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:linear-gradient(180deg,#e7f0e8 0%,#f7f2e5 42%,#f7f7f1 100%);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:#2c7056}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #c99543;outline-offset:3px}.shell{width:min(1100px,calc(100% - 30px));margin:auto;padding:20px 0 50px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 18px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--deep)}.brandmark{width:42px;height:42px;border-radius:15px;background:linear-gradient(145deg,#285b49,#173f35);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 8px 20px #214d4025}.brand small{display:block;color:var(--muted);font-weight:500;font-size:11px;letter-spacing:.3px}.top-actions{display:flex;gap:8px;flex-wrap:wrap}.ghost-btn,.mini-btn{border:1px solid var(--line);background:#ffffffb8;color:var(--deep);border-radius:999px;padding:8px 13px;font-size:13px}.hero{position:relative;overflow:hidden;border:1px solid #d7e4d5;border-radius:30px;padding:clamp(24px,5vw,52px);background:linear-gradient(120deg,#fdfcf5 0%,#eff4e9 58%,#e0ecdf 100%);box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;left:-90px;bottom:-170px;background:radial-gradient(circle,#c2d8bf99 0%,#c2d8bf00 70%);pointer-events:none}.eyebrow{color:var(--green2);font-weight:700;font-size:13px;letter-spacing:.4px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.25;margin:8px 0 12px;color:var(--deep)}.hero p{max-width:730px;margin:0;color:#53645b;font-size:clamp(15px,2vw,18px)}.hero-quote{margin-top:24px;border-right:3px solid var(--copper);padding:5px 14px;color:#56675e;font-size:14px}.hero-orb{position:absolute;left:8%;top:20%;width:110px;height:110px;border-radius:50%;border:1px solid #c4d7c4;box-shadow:inset 0 0 30px #ffffff99;opacity:.7}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chip{border:1px solid #d6e3d4;background:#ffffffa8;padding:5px 11px;border-radius:99px;font-size:12px;color:#50665a}.notice{margin:18px 0;padding:15px 17px;border-radius:16px;border:1px solid #e5d9bb;background:#fff9eb;color:#705a2f;font-size:13px}.notice strong{color:#664b1a}.notice.red{border-color:#efc8c7;background:#fff2f1;color:#743439}.notice.blue{border-color:#cbdfe5;background:#f1f8fa;color:#345e6c}.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,28px);box-shadow:0 8px 30px rgba(32,64,48,.055);margin-top:18px}.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:15px}.section-head h2{margin:0;color:var(--deep);font-size:clamp(21px,3vw,28px)}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}.stepper{display:flex;gap:5px;margin:22px 0 10px}.stepdot{height:5px;border-radius:10px;flex:1;background:#dce5da}.stepdot.done{background:var(--green2)}.step-caption{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field label,.field legend{font-weight:700;color:#354d42;font-size:14px}.field small,.hint{color:var(--muted);font-size:12px}.field input[type=text],.field input[type=number],.field select,.field textarea{width:100%;border:1px solid #d7e0d6;border-radius:12px;padding:11px 12px;background:#fffefa;color:var(--ink)}.field textarea{min-height:90px;resize:vertical}.choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.choice{position:relative;display:flex;align-items:flex-start;gap:9px;padding:12px;border:1px solid #dfe6dc;background:#fffefa;border-radius:13px;cursor:pointer;min-height:52px}.choice:has(input:checked){border-color:#6d9a7e;background:#f0f6ed;box-shadow:inset 0 0 0 1px #6d9a7e}.choice input{accent-color:var(--green);margin-top:6px;flex:0 0 auto}.choice span{font-size:13px}.radio-row{display:flex;flex-wrap:wrap;gap:8px}.radio-row .choice{flex:1 1 130px}.q-list{display:grid;gap:11px}.q-card{border:1px solid #e1e7df;background:#fffefa;border-radius:15px;padding:14px}.q-title{font-weight:700;color:#344c41;font-size:14px;margin:0 0 10px}.q-options{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.q-options label{border:1px solid #e0e6de;border-radius:10px;padding:8px 4px;text-align:center;cursor:pointer;font-size:11px;color:#5d6a62;line-height:1.45}.q-options input{display:block;margin:0 auto 5px;accent-color:var(--green)}.q-options label:has(input:checked){background:#edf5eb;border-color:#72a080;color:#244d38}.q-options.compact{grid-template-columns:repeat(4,minmax(0,1fr))}.subsection{margin:18px 0 10px;padding-bottom:7px;border-bottom:1px solid var(--line);color:var(--green);font-size:17px}.actions{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:12px 20px;font-weight:700;transition:transform .15s,filter .15s}.btn:hover{transform:translateY(-1px);filter:brightness(1.04)}.btn-primary{background:linear-gradient(135deg,#34765a,#214d40);color:#fff;box-shadow:0 8px 20px #214d4025}.btn-secondary{background:#edf2ea;color:#355345;border:1px solid #d8e3d7}.btn-danger{background:#fff0ef;color:#943a40;border:1px solid #efc8c7}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.hidden{display:none!important}.divider{height:1px;background:var(--line);margin:18px 0}.pill{display:inline-flex;align-items:center;border-radius:99px;padding:4px 10px;font-size:11px;font-weight:700}.pill.green{background:#e4f0e4;color:#2b6845}.pill.amber{background:#fff1d6;color:#805b1b}.pill.red{background:#ffe5e4;color:#96373c}.pill.blue{background:#e7f1f4;color:#376778}.result-banner{padding:19px;border-radius:17px;border:1px solid #d4e3d4;background:#f0f6ed}.result-banner.warning{border-color:#ead9b8;background:#fff8e9}.result-banner.danger{border-color:#efc6c5;background:#fff0ef}.result-banner h2{margin:6px 0;color:var(--deep)}.result-banner p{margin:5px 0 0;color:#596a60}.domain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.domain-card{border:1px solid var(--line);border-radius:15px;padding:15px;background:#fffefa}.domain-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.domain-card h3{margin:0;font-size:15px;color:var(--deep)}.bar{height:8px;border-radius:99px;background:#e8eee6;overflow:hidden;margin:12px 0 7px}.bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#78a985,#2c684b)}.domain-card p{margin:0;color:var(--muted);font-size:12px}.report-block{border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;background:#fffefa}.report-block h3{margin:0 0 7px;color:var(--deep);font-size:16px}.report-block p{margin:5px 0;color:#57675e;font-size:13px}.bullet{margin:7px 0;padding-right:20px;color:#4f6258;font-size:13px}.callout{padding:13px 15px;border-right:4px solid var(--green2);background:#eff5ed;border-radius:12px;font-size:13px;color:#405b49;margin:12px 0}.callout.red{border-right-color:var(--red);background:var(--redbg);color:#75393d}.callout.amber{border-right-color:#b18232;background:var(--amberbg);color:#735a2d}.smallprint{font-size:11px;color:#718078}.footer{margin:28px auto 0;text-align:center;color:#708078;font-size:11px}.footer a{color:#587966}.ref-list{padding-right:20px}.ref-list li{margin:8px 0;font-size:12px;overflow-wrap:anywhere}.checkline{display:flex;align-items:flex-start;gap:9px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fffefa}.checkline input{margin-top:7px;accent-color:var(--green)}.tag{display:inline-block;padding:3px 8px;background:#eef3ea;border-radius:99px;color:#45664f;font-size:11px;margin:2px}.meter-note{color:var(--muted);font-size:12px;margin-top:8px}.report-actions{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.soft{color:var(--muted)}
+@media(max-width:720px){.grid,.domain-grid{grid-template-columns:1fr}.q-options{grid-template-columns:repeat(3,minmax(0,1fr))}.q-options.compact{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-orb{left:-25px;top:3%;width:80px;height:80px}.topbar{align-items:flex-start}.top-actions{justify-content:flex-end}.choice-grid{grid-template-columns:1fr}.shell{width:min(100% - 20px,1100px)}.actions .btn{flex:1}.step-caption{gap:8px}}
+@media print{body{background:#fff!important}.shell{width:100%;padding:0}.topbar,.hero,.stepper,.step-caption,.actions,.report-actions,.no-print,.footer{display:none!important}.panel{box-shadow:none;border:0;padding:0;margin:0}.report-block,.domain-card,.result-banner{break-inside:avoid}.report-print-header{display:block!important}a{color:inherit;text-decoration:none}.report-block{border-color:#bbb}}
+.report-print-header{display:none}
+
+/* RELATIONSHIP MODES — extension of the existing AAFIYA visual system */
+.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.mode-card{display:flex;align-items:flex-start;gap:12px;padding:16px;border:1px solid var(--a-border,var(--line));border-radius:17px;background:var(--a-surface,var(--surface));cursor:pointer;min-height:104px}
+.mode-card:has(input:checked){border-color:var(--a-primary,var(--green2));background:var(--a-surface2,var(--sage));box-shadow:inset 0 0 0 1px var(--a-primary,var(--green2))}
+.mode-card input{margin-top:5px;accent-color:var(--a-primary,var(--green))}
+.mode-card strong{display:block;color:var(--a-primary2,var(--deep));font-size:15px}
+.mode-card small{display:block;color:var(--a-muted,var(--muted));font-size:12px;line-height:1.65;margin-top:4px}
+.pair-response{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:9px}
+.pair-person{border:1px solid var(--a-border,var(--line));background:var(--a-surface,var(--surface));border-radius:13px;padding:11px;min-width:0}
+.pair-person-title{font-weight:700;color:var(--a-primary2,var(--deep));font-size:12px;margin-bottom:7px}
+.pair-person .q-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+.person-panel{border:1px solid var(--a-border,var(--line));background:var(--a-surface,var(--surface));border-radius:18px;padding:16px;margin:12px 0}
+.person-panel h3{margin:0 0 12px;color:var(--a-primary2,var(--deep));font-size:17px}
+.person-panel .field{margin-top:12px}
+.person-label{display:inline-flex;padding:4px 10px;border-radius:99px;background:var(--a-surface2,var(--sage));color:var(--a-primary2,var(--deep));font-size:11px;font-weight:700;margin-bottom:8px}
+.safety-person-head{padding:12px;border-radius:14px;background:var(--a-surface2,var(--sage));margin-bottom:12px}
+.compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.compare-cell{border:1px solid var(--a-border,var(--line));border-radius:12px;padding:10px;background:var(--a-surface,var(--surface))}
+.compare-cell strong{display:block;color:var(--a-primary2,var(--deep));font-size:12px}
+.compare-cell span{font-size:15px;font-weight:700}
+.gap-label{font-size:11px;color:var(--a-muted,var(--muted));margin-top:4px}
+@media(max-width:720px){.mode-grid,.pair-response,.compare-grid{grid-template-columns:1fr}.pair-person .q-options{grid-template-columns:repeat(3,minmax(0,1fr))}.mode-card{min-height:unset}}
+
+</style>
+
+<style id="aafiya-advanced-redesign">
+
+:root[data-aafiya-theme="sage"]{
+ --a-bg:#f1f5ef;--a-surface:#fffefa;--a-surface2:#e8efe7;--a-ink:#263a31;--a-muted:#697c71;--a-primary:#47745d;--a-primary2:#28513f;--a-soft:#dfeadf;--a-border:#d7e2d7;--a-accent:#b99a62;
+}
+:root[data-aafiya-theme="ocean"]{
+ --a-bg:#eef4f7;--a-surface:#fcfefe;--a-surface2:#e4eef2;--a-ink:#263a45;--a-muted:#687d88;--a-primary:#527f91;--a-primary2:#315e70;--a-soft:#dceaf0;--a-border:#d5e2e8;--a-accent:#a6bdc8;
+}
+:root[data-aafiya-theme="lavender"]{
+ --a-bg:#f3f1f8;--a-surface:#fffefe;--a-surface2:#ece8f3;--a-ink:#393348;--a-muted:#756f83;--a-primary:#796d96;--a-primary2:#55496d;--a-soft:#e8e3f0;--a-border:#e0daea;--a-accent:#c1a9bd;
+}
+:root[data-aafiya-theme="peach"]{
+ --a-bg:#faf2ed;--a-surface:#fffdfa;--a-surface2:#f4e7df;--a-ink:#49372f;--a-muted:#85746c;--a-primary:#b17d65;--a-primary2:#825641;--a-soft:#f2e1d7;--a-border:#eadbd2;--a-accent:#c6a271;
+}
+:root[data-aafiya-theme="sand"]{
+ --a-bg:#f4f1e7;--a-surface:#fffdf7;--a-surface2:#eeeadd;--a-ink:#403d32;--a-muted:#817b6a;--a-primary:#8b8968;--a-primary2:#62694e;--a-soft:#e8e6d8;--a-border:#e2ddcd;--a-accent:#b49a67;
+}
+:root[data-aafiya-theme]{
+ color-scheme:light;
+ --ink:var(--a-ink);--muted:var(--a-muted);--deep:var(--a-primary2);--forest:var(--a-primary2);--pine:var(--a-primary);
+ --green:var(--a-primary);--green2:var(--a-primary);--sage:var(--a-soft);--sage2:var(--a-surface2);--mint:var(--a-soft);
+ --ivory:var(--a-surface);--sand:var(--a-surface2);--sky:var(--a-surface2);--lav:var(--a-surface2);
+ --paper:var(--a-bg);--surface:var(--a-surface);--white:var(--a-surface);--line:var(--a-border);
+ --copper:var(--a-accent);--gold:var(--a-accent);--blue:var(--a-primary);--bluebg:var(--a-surface2);
+ --shadow:0 18px 48px color-mix(in srgb,var(--a-primary2) 11%,transparent);
+}
+
+
+/* AAFIYA ADVANCED VISUAL SYSTEM — layout and presentation only */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body[data-aafiya-product]{min-width:320px;min-height:100vh;overflow-x:hidden;color:var(--a-ink,var(--ink,#263a31));background:
+ radial-gradient(ellipse at 4% 0%,color-mix(in srgb,var(--a-primary) 10%,transparent),transparent 34%),
+ radial-gradient(ellipse at 100% 24%,color-mix(in srgb,var(--a-accent) 11%,transparent),transparent 32%),
+ linear-gradient(180deg,var(--a-bg,var(--paper,#f1f5ef)),color-mix(in srgb,var(--a-bg,var(--paper,#f1f5ef)) 78%,white));
+ color:var(--a-ink,var(--ink));}
+body[data-aafiya-product]::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.24;background-image:radial-gradient(circle at 16% 18%,var(--a-primary) 0 1px,transparent 1.6px),radial-gradient(circle at 78% 70%,var(--a-accent) 0 1px,transparent 1.6px);background-size:38px 38px,54px 54px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+body[data-aafiya-product] a{ text-underline-offset:3px }
+body[data-aafiya-product] button,body[data-aafiya-product] input,body[data-aafiya-product] select,body[data-aafiya-product] textarea{font-family:inherit}
+body[data-aafiya-product] :focus-visible{outline:3px solid color-mix(in srgb,var(--a-accent) 82%,white);outline-offset:3px}
+body[data-aafiya-product] .wrap{width:min(1320px,calc(100% - 44px));max-width:1320px;margin-inline:auto}
+body[data-aafiya-product] .shell{width:min(1280px,calc(100% - 44px));max-width:1280px;margin-inline:auto}
+body[data-aafiya-product] header.topbar{position:sticky;top:0;z-index:150;background:color-mix(in srgb,var(--a-surface) 90%,transparent)!important;color:var(--a-ink)!important;border-bottom:1px solid var(--a-border)!important;box-shadow:0 8px 28px color-mix(in srgb,var(--a-primary2) 7%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+body[data-aafiya-product] .topin{max-width:1320px;margin-inline:auto;min-height:72px;padding:8px 0;display:flex;align-items:center;justify-content:space-between;gap:14px}
+body[data-aafiya-product] .brand,body[data-aafiya-product] .brandbox{color:var(--a-primary2)!important}
+body[data-aafiya-product] .brand small{color:var(--a-muted)!important}
+body[data-aafiya-product] .brandmark{background:linear-gradient(145deg,var(--a-soft),var(--a-surface2))!important;color:var(--a-primary2)!important;border:1px solid var(--a-border);box-shadow:0 8px 22px color-mix(in srgb,var(--a-primary2) 10%,transparent)}
+body[data-aafiya-product] .nav{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+body[data-aafiya-product] .nav button{border:1px solid transparent;border-radius:999px;background:transparent;color:var(--a-muted);padding:9px 12px;transition:background .2s,border-color .2s,color .2s}
+body[data-aafiya-product] .nav button:hover,body[data-aafiya-product] .nav button.active,body[data-aafiya-product] .nav button[aria-current="page"]{background:var(--a-surface2);border-color:var(--a-border);color:var(--a-primary2)}
+body[data-aafiya-product] .top-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+body[data-aafiya-product] .hero{border-radius:30px;box-shadow:0 24px 60px color-mix(in srgb,var(--a-primary2) 14%,transparent);overflow:hidden}
+body[data-aafiya-product] .hero-bg{background-color:var(--a-primary2)}
+body[data-aafiya-product] .hero-copy{max-width:820px}
+body[data-aafiya-product] .hero h1{letter-spacing:0;line-height:1.22}
+body[data-aafiya-product] .eyebrow{letter-spacing:.08em}
+body[data-aafiya-product] .section-head{margin-block:30px 16px}
+body[data-aafiya-product] .section-head h2,body[data-aafiya-product] .sectionHead h2,body[data-aafiya-product] .page-head h2{color:var(--a-primary2)!important}
+body[data-aafiya-product] .tile,body[data-aafiya-product] .panel,body[data-aafiya-product] .card,body[data-aafiya-product] .resource-card,body[data-aafiya-product] .skill-card,body[data-aafiya-product] .kb-card,body[data-aafiya-product] .q-card,body[data-aafiya-product] .module-card,body[data-aafiya-product] .result-card,body[data-aafiya-product] .question,body[data-aafiya-product] .ency-card,body[data-aafiya-product] .ageBtn,body[data-aafiya-product] .section-card{background:color-mix(in srgb,var(--a-surface) 95%,white)!important;border:1px solid var(--a-border)!important;border-radius:22px!important;box-shadow:0 12px 34px color-mix(in srgb,var(--a-primary2) 7%,transparent)!important}
+body[data-aafiya-product] .tile,body[data-aafiya-product] .resource-card,body[data-aafiya-product] .skill-card,body[data-aafiya-product] .kb-card{padding:22px}
+body[data-aafiya-product] .tile:hover,body[data-aafiya-product] .card:hover,body[data-aafiya-product] .ageBtn:hover{transform:translateY(-3px);box-shadow:0 18px 42px color-mix(in srgb,var(--a-primary2) 12%,transparent)!important}
+body[data-aafiya-product] .ico,body[data-aafiya-product] .tileIcon,body[data-aafiya-product] .tile-ico,body[data-aafiya-product] .icon,body[data-aafiya-product] .brandmark{border-radius:16px}
+body[data-aafiya-product] .btn,body[data-aafiya-product] .btn-primary,body[data-aafiya-product] .go,body[data-aafiya-product] .ghost,body[data-aafiya-product] .ghost-btn,body[data-aafiya-product] button.btn{border-radius:13px;transition:transform .18s,box-shadow .18s,background .18s}
+body[data-aafiya-product] .btn:not(.secondary),body[data-aafiya-product] .btn-primary,body[data-aafiya-product] .go{background:linear-gradient(135deg,var(--a-primary),var(--a-primary2))!important;border-color:transparent!important;color:#fff!important;box-shadow:0 8px 18px color-mix(in srgb,var(--a-primary2) 18%,transparent)}
+body[data-aafiya-product] .btn:hover,body[data-aafiya-product] .btn-primary:hover,body[data-aafiya-product] .go:hover{transform:translateY(-1px);box-shadow:0 12px 24px color-mix(in srgb,var(--a-primary2) 22%,transparent)}
+body[data-aafiya-product] .btn.secondary,body[data-aafiya-product] .ghost,body[data-aafiya-product] .ghost-btn{background:var(--a-surface)!important;color:var(--a-primary2)!important;border:1px solid var(--a-border)!important}
+body[data-aafiya-product] input,body[data-aafiya-product] select,body[data-aafiya-product] textarea{border:1px solid var(--a-border)!important;border-radius:12px!important;background:var(--a-surface)!important;color:var(--a-ink)!important;min-height:42px;max-width:100%;}
+body[data-aafiya-product] input:focus,body[data-aafiya-product] select:focus,body[data-aafiya-product] textarea:focus{border-color:var(--a-primary)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--a-primary) 12%,transparent)!important;outline:0}
+body[data-aafiya-product] .notice,body[data-aafiya-product] .callout,body[data-aafiya-product] .hadith-banner,body[data-aafiya-product] .verseBar{border-radius:18px!important;box-shadow:0 8px 24px color-mix(in srgb,var(--a-primary2) 5%,transparent)}
+body[data-aafiya-product] .notice:not(.red):not(.danger):not(.warn):not(.amber),body[data-aafiya-product] .callout:not(.red):not(.danger){background:var(--a-surface2)!important;border-color:var(--a-border)!important;color:var(--a-ink)!important}
+body[data-aafiya-product] .notice strong{color:var(--a-primary2)!important}
+body[data-aafiya-product] .pill,body[data-aafiya-product] .chip{border-radius:999px}
+body[data-aafiya-product] .footer,body[data-aafiya-product] .owner-footer,body[data-aafiya-product] footer{border-color:var(--a-border)!important;color:var(--a-muted)!important}
+body[data-aafiya-product] .footer a,body[data-aafiya-product] footer a{color:var(--a-primary2)}
+body[data-aafiya-product] .page-head{margin-block:14px 24px}
+body[data-aafiya-product] .field label{color:var(--a-primary2)}
+body[data-aafiya-product] .stepper .stepdot.done,body[data-aafiya-product] .progress>span,body[data-aafiya-product] .progress-fill{background:var(--a-primary)!important}
+body[data-aafiya-product] .section{border-radius:24px}
+body[data-aafiya-product] .modal,.modal-card,body[data-aafiya-product] dialog{border-radius:24px}
+body[data-aafiya-product] .modal,body[data-aafiya-product] dialog{background:var(--a-surface);border:1px solid var(--a-border);color:var(--a-ink);box-shadow:0 24px 70px #14291f30}
+body[data-aafiya-product] .modal::backdrop,body[data-aafiya-product] dialog::backdrop{background:#182b2480;backdrop-filter:blur(4px)}
+
+/* HOME — editorial landing page with spacious bento cards */
+body[data-aafiya-product="home"] .wrap{width:min(1380px,calc(100% - 52px));padding:24px 0 48px}
+body[data-aafiya-product="home"] .topbar{padding:8px 4px 18px;margin-bottom:8px;background:transparent!important;border:0!important;box-shadow:none!important;position:relative}
+body[data-aafiya-product="home"] .brand{font-size:23px}
+body[data-aafiya-product="home"] .brand-mark{width:48px;height:48px;border-radius:18px;font-size:25px}
+body[data-aafiya-product="home"] .hero{position:relative;min-height:300px;margin:0 0 34px;padding:clamp(34px,6vw,72px);border:1px solid color-mix(in srgb,var(--a-primary2) 18%,white);background:
+ radial-gradient(circle at 88% 20%,color-mix(in srgb,var(--a-accent) 24%,transparent),transparent 23%),
+ radial-gradient(circle at 8% 100%,color-mix(in srgb,var(--a-primary) 24%,transparent),transparent 30%),
+ linear-gradient(125deg,var(--a-primary2),var(--a-primary) 72%,color-mix(in srgb,var(--a-primary) 70%,var(--a-accent)))!important;color:#fff;isolation:isolate}
+body[data-aafiya-product="home"] .hero:before{width:460px;height:460px;left:-120px;top:-240px;border-color:#ffffff22;box-shadow:0 0 0 38px #ffffff09,0 0 0 78px #ffffff07}
+body[data-aafiya-product="home"] .hero:after{width:290px;height:290px;right:5%;bottom:-225px;border-color:#ffffff24;box-shadow:0 0 0 28px #ffffff09,0 0 0 60px #ffffff07}
+body[data-aafiya-product="home"] .hero .eyebrow{color:#f2e8d0}
+body[data-aafiya-product="home"] .hero h1{font-size:clamp(48px,7vw,82px);margin-bottom:16px}
+body[data-aafiya-product="home"] .hero p{font-size:clamp(16px,2vw,20px);line-height:1.95;color:#f2f6f0;max-width:850px}
+body[data-aafiya-product="home"] .verse{border-radius:999px;padding:10px 20px;background:#ffffff13;border-color:#ffffff32;color:#fff5e4}
+body[data-aafiya-product="home"] .section-head{margin:40px 4px 18px}
+body[data-aafiya-product="home"] .section-head h2{font-size:clamp(24px,3vw,32px)}
+body[data-aafiya-product="home"] .section-head p{font-size:14px}
+body[data-aafiya-product="home"] .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+body[data-aafiya-product="home"] .card{grid-column:span 6;position:relative;isolation:isolate;min-height:270px;padding:clamp(22px,2.7vw,34px);overflow:hidden;border-radius:28px!important;border:1px solid var(--a-border)!important;background:linear-gradient(145deg,var(--a-surface),color-mix(in srgb,var(--a-surface2) 52%,white))!important;}
+body[data-aafiya-product="home"] .card:before{content:"";position:absolute;z-index:-1;width:190px;height:190px;left:-64px;bottom:-100px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--a-primary) 18%,transparent),transparent 70%)}
+body[data-aafiya-product="home"] .card:nth-child(1){border-top:4px solid #789b78!important}
+body[data-aafiya-product="home"] .card:nth-child(2){border-top:4px solid #7198a7!important}
+body[data-aafiya-product="home"] .card:nth-child(3){border-top:4px solid #c49c68!important}
+body[data-aafiya-product="home"] .card:nth-child(4){border-top:4px solid #9585ad!important}
+body[data-aafiya-product="home"] .card .icon{width:58px;height:58px;border-radius:19px;background:var(--a-surface2);font-size:28px}
+body[data-aafiya-product="home"] .card h3{font-size:clamp(21px,2vw,25px);color:var(--a-primary2)}
+body[data-aafiya-product="home"] .card p{font-size:15px;line-height:1.9;color:var(--a-muted)}
+body[data-aafiya-product="home"] .card .label{color:var(--a-muted);font-size:12px}
+body[data-aafiya-product="home"] .card-foot{gap:14px;flex-wrap:wrap}
+body[data-aafiya-product="home"] .card .btn{min-height:46px;padding-inline:20px;border-radius:14px}
+body[data-aafiya-product="home"] .featured{grid-column:span 12;min-height:220px;display:flex;flex-direction:column;background:linear-gradient(110deg,color-mix(in srgb,var(--a-primary) 9%,var(--a-surface)),var(--a-surface))!important;border-inline-start:5px solid var(--a-primary)!important}
+body[data-aafiya-product="home"] .featured .card-top{align-items:center}
+body[data-aafiya-product="home"] .notice{margin-top:32px;padding:22px 26px;background:var(--a-surface2)!important;border:1px solid var(--a-border)!important;border-inline-start:5px solid var(--a-primary)!important;border-radius:22px!important;font-size:14px;line-height:1.9}
+body[data-aafiya-product="home"] footer{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:14px;margin-top:30px;padding:24px 10px;border-top:1px solid var(--a-border);font-size:13px}
+body[data-aafiya-product="home"] footer .credit{color:var(--a-primary2);font-weight:700}
+body[data-aafiya-product="home"] .footer-site-link{grid-column:1/-1;justify-self:center;display:inline-flex;gap:9px;align-items:center;color:var(--a-primary2);font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px;background:var(--a-surface2);border:1px solid var(--a-border)}
+
+/* FAMILY — warmer, nurturing editorial cards */
+body[data-aafiya-product="family"] .topbar{background:color-mix(in srgb,var(--a-surface) 92%,transparent)!important}
+body[data-aafiya-product="family"] .hero{padding:14px 0 22px;margin-top:12px}
+body[data-aafiya-product="family"] .heroCard{position:relative;overflow:hidden;padding:clamp(22px,4vw,44px);border:1px solid var(--a-border);border-radius:30px;background:linear-gradient(118deg,var(--a-surface),var(--a-surface2));box-shadow:0 20px 48px color-mix(in srgb,var(--a-primary2) 9%,transparent)}
+body[data-aafiya-product="family"] .heroArt{border-radius:26px;overflow:hidden;background:var(--a-surface2);padding:12px}
+body[data-aafiya-product="family"] .familyHeroImage{width:100%;max-width:100%;object-fit:contain;border-radius:20px}
+body[data-aafiya-product="family"] .hero h1{color:var(--a-primary2)!important}
+body[data-aafiya-product="family"] .hero p{color:var(--a-muted)!important}
+body[data-aafiya-product="family"] .verseBar{background:var(--a-surface2)!important;border:1px solid var(--a-border)!important}
+body[data-aafiya-product="family"] .tile{padding:22px;border-top:0!important;min-height:180px}
+body[data-aafiya-product="family"] .ageBtn{min-height:165px;padding:22px}
+body[data-aafiya-product="family"] .themePanel:has(#themeTitle){display:none!important}
+
+/* MENTAL WELLBEING — calm clinical / spacious layout */
+body[data-aafiya-product="mental"] .hero{min-height:420px}
+body[data-aafiya-product="mental"] .hero-bg{background-position:center;background-size:cover;filter:saturate(.72)}
+body[data-aafiya-product="mental"] .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,color-mix(in srgb,var(--a-primary2) 45%,transparent),transparent 85%)}
+body[data-aafiya-product="mental"] .hero-copy{padding:clamp(28px,5vw,64px);max-width:850px}
+body[data-aafiya-product="mental"] .hadith-banner{background:linear-gradient(110deg,var(--a-surface),var(--a-surface2))!important;border:1px solid var(--a-border)!important;padding:20px 24px}
+body[data-aafiya-product="mental"] .tile{min-height:170px}
+body[data-aafiya-product="mental"] .screen{max-width:100%}
+
+/* RECOVERY — dawn / forward movement, clear navigation */
+body[data-aafiya-product="recovery"] .topbar{background:color-mix(in srgb,var(--a-surface) 94%,transparent)!important}
+body[data-aafiya-product="recovery"] .layout{gap:22px;padding-top:18px;align-items:start}
+body[data-aafiya-product="recovery"] .sidebar{background:color-mix(in srgb,var(--a-surface) 96%,white)!important;border:1px solid var(--a-border)!important;border-radius:24px!important;box-shadow:0 16px 36px color-mix(in srgb,var(--a-primary2) 9%,transparent)!important;padding:14px}
+body[data-aafiya-product="recovery"] .side-label{color:var(--a-muted)}
+body[data-aafiya-product="recovery"] .side-nav button{border-radius:13px;color:var(--a-ink)}
+body[data-aafiya-product="recovery"] .side-nav button.active{background:var(--a-soft)!important;color:var(--a-primary2)!important;font-weight:700}
+body[data-aafiya-product="recovery"] .content{min-width:0}
+body[data-aafiya-product="recovery"] .hero{min-height:410px}
+body[data-aafiya-product="recovery"] .hero-bg{background-position:center;background-size:cover;filter:saturate(.8)}
+body[data-aafiya-product="recovery"] .card{border-radius:20px!important}
+
+/* BPD — emotional steadiness, soft lavender / teal visual character */
+body[data-aafiya-product="bpd"] .hero{min-height:430px}
+body[data-aafiya-product="bpd"] .hero-bg{background-position:center;background-size:cover;filter:saturate(.68)}
+body[data-aafiya-product="bpd"] .hero-copy{max-width:760px}
+body[data-aafiya-product="bpd"] .hadith-banner{background:linear-gradient(115deg,var(--a-surface),var(--a-surface2))!important;border:1px solid var(--a-border)!important}
+body[data-aafiya-product="bpd"] .tile{min-height:185px}
+body[data-aafiya-product="bpd"] .crisis-banner{border-radius:18px}
+
+/* RELATIONSHIPS — balanced two-tone, calm and human */
+body[data-aafiya-product="relationships"] .shell{padding-top:16px;padding-bottom:56px}
+body[data-aafiya-product="relationships"] .topbar{padding:10px 14px;border:1px solid var(--a-border)!important;border-radius:20px;margin-bottom:20px;box-shadow:0 8px 28px color-mix(in srgb,var(--a-primary2) 7%,transparent)}
+body[data-aafiya-product="relationships"] .hero{background:linear-gradient(125deg,var(--a-surface),var(--a-surface2))!important;border-color:var(--a-border)!important;padding:clamp(26px,5vw,58px)}
+body[data-aafiya-product="relationships"] .hero h1{color:var(--a-primary2)}
+body[data-aafiya-product="relationships"] .hero p{color:var(--a-muted)}
+body[data-aafiya-product="relationships"] .hero-quote{background:color-mix(in srgb,var(--a-primary) 10%,var(--a-surface));border-color:var(--a-border);border-radius:16px}
+body[data-aafiya-product="relationships"] .stepper .stepdot{height:7px;border-radius:99px}
+body[data-aafiya-product="relationships"] .q-card{border-radius:20px}
+body[data-aafiya-product="relationships"] .panel{margin-top:20px}
+
+/* Palette picker — shared across home and all five independent platforms */
+.aafiya-theme-dock{position:fixed;left:18px;bottom:18px;z-index:9999;direction:rtl;font:inherit;}
+.aafiya-theme-trigger{display:flex;align-items:center;gap:9px;min-height:46px;padding:9px 15px;border:1px solid var(--a-border);border-radius:999px;background:color-mix(in srgb,var(--a-surface) 94%,white);color:var(--a-primary2);box-shadow:0 12px 35px #1d352b22;backdrop-filter:blur(16px);font-family:inherit;font-size:13px;font-weight:600;line-height:1.2;cursor:pointer}
+.aafiya-theme-trigger svg{width:19px;height:19px;flex:none}
+.aafiya-theme-menu{position:absolute;left:0;bottom:58px;width:min(282px,calc(100vw - 34px));padding:15px;border:1px solid var(--a-border);border-radius:20px;background:var(--a-surface);box-shadow:0 20px 60px #182b2430;backdrop-filter:blur(18px)}
+.aafiya-theme-menu[hidden]{display:none!important}
+.aafiya-theme-menu-title{margin:0 0 11px;color:var(--a-primary2);font-size:14px;font-weight:700}
+.aafiya-theme-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.aafiya-theme-option{display:flex;align-items:center;gap:8px;min-width:0;padding:9px 8px;border:1px solid var(--a-border);border-radius:13px;background:var(--a-surface);color:var(--a-ink);font-family:inherit;font-size:12px;font-weight:500;line-height:1.3;text-align:right;cursor:pointer}
+.aafiya-theme-option[aria-pressed="true"]{border-color:var(--a-primary);background:var(--a-surface2);box-shadow:inset 0 0 0 1px var(--a-primary)}
+.aafiya-swatches{display:inline-flex;flex:none;gap:2px;direction:ltr}
+.aafiya-swatches i{display:block;width:8px;height:19px;border-radius:5px}
+.aafiya-theme-help{display:block;margin-top:10px;color:var(--a-muted);font-size:11px;line-height:1.6}
+.aafiya-theme-dock button:focus-visible{outline:3px solid var(--a-accent);outline-offset:3px}
+@media(max-width:760px){
+ body[data-aafiya-product] .wrap{width:calc(100% - 26px);max-width:none}
+ body[data-aafiya-product] .shell{width:calc(100% - 24px);max-width:none}
+ body[data-aafiya-product] .topin{min-height:62px;height:auto;flex-wrap:wrap;padding:9px 0;gap:9px}
+ body[data-aafiya-product] .nav{order:3;width:100%;max-width:100%;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding:2px 0 5px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+ body[data-aafiya-product] .nav button{white-space:nowrap;flex:0 0 auto;font-size:12px!important;padding:8px 10px}
+ body[data-aafiya-product="home"] .wrap{width:calc(100% - 26px);padding-top:14px}
+ body[data-aafiya-product="home"] .hero{min-height:unset;padding:32px 23px;border-radius:24px}
+ body[data-aafiya-product="home"] .hero h1{font-size:clamp(42px,13vw,64px)}
+ body[data-aafiya-product="home"] .grid{grid-template-columns:1fr;gap:13px}
+ body[data-aafiya-product="home"] .card,body[data-aafiya-product="home"] .featured{grid-column:1;min-height:unset;padding:21px}
+ body[data-aafiya-product="home"] .card-foot{align-items:flex-start}
+ body[data-aafiya-product="home"] footer{grid-template-columns:1fr;text-align:center}
+ body[data-aafiya-product="home"] .footer-site-link{grid-column:1;justify-self:center}
+ body[data-aafiya-product="family"] .heroCard{grid-template-columns:1fr;padding:20px;gap:18px}
+ body[data-aafiya-product="family"] .heroArt{grid-row:1}
+ body[data-aafiya-product="family"] .familyHeroImage{height:auto;max-height:280px}
+ body[data-aafiya-product="family"] .hero h1{font-size:clamp(28px,8vw,38px)}
+ body[data-aafiya-product="family"] .nav{justify-content:flex-start}
+ body[data-aafiya-product="mental"] .hero,body[data-aafiya-product="bpd"] .hero,body[data-aafiya-product="recovery"] .hero{min-height:0;border-radius:23px;margin:14px 0 20px}
+ body[data-aafiya-product="mental"] .hero-copy,body[data-aafiya-product="bpd"] .hero-copy,body[data-aafiya-product="recovery"] .hero-copy{padding:25px 21px}
+ body[data-aafiya-product="mental"] .hero h1,body[data-aafiya-product="bpd"] .hero h1,body[data-aafiya-product="recovery"] .hero h1{font-size:clamp(27px,7vw,40px)}
+ body[data-aafiya-product="recovery"] .layout{gap:10px;padding-top:8px}
+ body[data-aafiya-product="recovery"] .sidebar{top:62px;border-radius:0 0 16px 16px!important;max-width:100%;min-width:0}
+ body[data-aafiya-product="recovery"] .content{padding:4px 0 30px}
+ body[data-aafiya-product="relationships"] .topbar{align-items:center;padding:10px;flex-wrap:wrap}
+ body[data-aafiya-product="relationships"] .top-actions{width:100%;justify-content:flex-start}
+ body[data-aafiya-product="relationships"] .hero{padding:25px 20px;border-radius:24px}
+ body[data-aafiya-product="relationships"] .grid,body[data-aafiya-product="relationships"] .choice-grid{grid-template-columns:1fr}
+ body[data-aafiya-product] .fields,body[data-aafiya-product] .form-grid{grid-template-columns:minmax(0,1fr)}
+ .aafiya-theme-dock{left:12px;bottom:12px}
+ .aafiya-theme-trigger{min-height:43px;padding:8px 12px}
+ .aafiya-theme-menu{bottom:53px}
+}
+@media(max-width:430px){
+ body[data-aafiya-product] .topin{gap:7px}
+ body[data-aafiya-product] .brand{font-size:17px!important}
+ body[data-aafiya-product] .brandmark{width:36px;height:36px}
+ body[data-aafiya-product] .panel{padding:16px!important}
+ body[data-aafiya-product] .actions{gap:9px}
+ body[data-aafiya-product] .actions .btn{width:100%;max-width:100%}
+ body[data-aafiya-product="home"] .card{padding:18px}
+ body[data-aafiya-product="home"] .card-foot{flex-direction:column;align-items:stretch}
+ body[data-aafiya-product="home"] .card-foot .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){body[data-aafiya-product] *,body[data-aafiya-product] *::before,body[data-aafiya-product] *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{.aafiya-theme-dock{display:none!important}body[data-aafiya-product]{background:white!important}body[data-aafiya-product] .tile,body[data-aafiya-product] .panel,body[data-aafiya-product] .card{box-shadow:none!important}}
+
+</style>
+</head>
+<body data-aafiya-product="relationships" data-aafiya-default="peach">
+<div class="shell">
+  <header class="topbar">
+    <div class="brand"><div class="brandmark" aria-hidden="true">ع</div><div>عَافِيَة <small>مساحة للفهم والدعم</small></div></div>
+    <div class="top-actions"><a class="ghost-btn" href="./index.html" aria-label="العودة إلى بوابة عافية">العودة إلى عافية</a><button class="ghost-btn" type="button" id="openPrivacy">الخصوصية والمنهجية</button></div>
+  </header>
+
+  <section class="hero" id="intro">
+    <div class="hero-orb" aria-hidden="true"></div>
+    <div class="eyebrow">المساحة الخامسة من عافية • العلاقات والارتباط</div>
+    <h1>عَافِيَة في العلاقات</h1>
+    <p>افهم علاقتك، واكتشف نقاط القوة ومناطق الاحتياج، وميّز بين العلاقة التي تحتاج إلى حوار وإصلاح والعلاقة التي أصبح الأمان فيها أولوية.</p>
+    <div class="hero-quote">ليس الهدف أن نحكم على شخص، بل أن نفهم ما يحدث بينكما، وما الذي يحتاج إلى حماية أو تغيير.</div>
+    <div class="chips"><span class="chip">التعارف</span><span class="chip">الخطوبة</span><span class="chip">الزواج</span><span class="chip">إعادة بناء العلاقة</span><span class="chip">خصوصية محلية</span></div>
+  </section>
+
+  <div class="notice"><strong>قبل البدء:</strong> هذه أداة تثقيفية للاستكشاف الذاتي وليست اختبارًا نفسيًا مقننًا، ولا تشخيصًا لك أو للطرف الآخر، ولا تستطيع التنبؤ بنجاح الزواج أو ضرورة الانفصال. لا يوجد تشخيص نفسي يجعل الإنسان غير صالح للحب أو الزواج بمفرده.</div>
+
+  <div class="stepper" id="stepper" aria-label="مراحل الاستبيان"><span class="stepdot done"></span><span class="stepdot"></span><span class="stepdot"></span><span class="stepdot"></span><span class="stepdot"></span><span class="stepdot"></span></div>
+  <div class="step-caption"><span id="stepName">قبل البدء</span><span id="stepCount">المرحلة 1 من 6</span></div>
+
+  <main>
+    <section class="panel" id="step0">
+      <div class="section-head"><div><h2>ابدأ من سياق علاقتك</h2><p>اختر الطريقة التي تناسبك، وسنخصص الأسئلة والنتيجة وفقًا لها.</p></div><span class="pill green">تهيئة قصيرة</span></div>
+      <div class="notice blue">الاستبيان مخصص للبالغين 18 سنة فأكثر. كل طرف يجيب عن نفسه فقط. لا توجد إجابة نموذجية، ولا يُستخدم اسم أي اضطراب نفسي للحكم على صلاحية شخص للعلاقة.</div>
+      <h3 class="subsection">كيف تريدان إجراء الاستكشاف؟</h3>
+      <div class="mode-grid" role="radiogroup" aria-label="طريقة الاستكشاف">
+        <label class="mode-card"><input type="radio" name="assessmentMode" value="individual" checked><span><strong>استبيان فردي</strong><small>تجيب أنت وحدك عن تجربتك، وتحصل على تقرير خاص يعكس وجهة نظرك فقط.</small></span></label>
+        <label class="mode-card"><input type="radio" name="assessmentMode" value="joint"><span><strong>استبيان مشترك للطرفين</strong><small>تجيبان عن الأسئلة نفسها، كل طرف بإجاباته، ثم تشاهدان خريطة مقارنة مشتركة وتناقشان الفروق سويًا.</small></span></label>
+      </div>
+      <div class="notice" id="jointConsentNote"><strong>قبل اختيار المسار المشترك:</strong> إجابات الطرفين وملخصاتهما ستظهر في التقرير نفسه وباطلاع مشترك. اختارا هذا المسار فقط إذا كان كل منكما حرًا في الإجابة دون ضغط أو خوف، ومتفقًا على مشاركة ما يكتبه. يمكن تخطي الأسئلة الشخصية. هذا المسار ليس مناسبًا عند وجود عنف أو تهديد أو سيطرة أو خوف من الانتقام.</div>
+      <div class="grid">
+        <div class="field"><label for="selfGender">نوعك</label><select id="selfGender" required><option value="">اختر</option><option value="ذكر">ذكر</option><option value="أنثى">أنثى</option></select><small>نستخدم الاختيار لتخصيص بعض السياقات الاجتماعية فقط، لا لتغيير معايير الأمان أو التقييم.</small></div>
+        <div class="field"><label for="partnerGender">نوع الطرف الآخر</label><select id="partnerGender" required><option value="">اختر</option><option value="ذكر">ذكر</option><option value="أنثى">أنثى</option></select><small>الاختياران المتاحان: ذكر أو أنثى.</small></div>
+        <div class="field"><label for="stage">ما طبيعة العلاقة الحالية؟</label><select id="stage"><option value="dating">تعارف أو ارتباط عاطفي</option><option value="engaged">خطوبة أو استعداد رسمي للزواج</option><option value="married">زواج</option><option value="rebuilding">انفصال أو محاولة العودة وإصلاح العلاقة</option></select></div>
+        <div class="field"><label for="duration">منذ متى بدأت العلاقة؟ (اختياري)</label><select id="duration"><option value="">لم أحدد</option><option>أقل من 6 أشهر</option><option>من 6 أشهر إلى سنة</option><option>من سنة إلى 3 سنوات</option><option>من 3 إلى 5 سنوات</option><option>أكثر من 5 سنوات</option></select></div>
+      </div>
+      <div class="divider"></div>
+      <label class="checkline"><input type="checkbox" id="adultConfirm"><span><strong id="adultConfirmText">أؤكد أن عمري 18 عامًا أو أكثر.</strong><br><span class="smallprint">إذا كان أحدكما أصغر من 18 عامًا، لا تكملا هذا الاستبيان؛ اطلبا دعمًا مناسبًا للعمر من شخص بالغ موثوق أو مختص.</span></span></label>
+      <label class="checkline" style="margin-top:9px"><input type="checkbox" id="deviceSafe"><span id="deviceSafeText">أستخدم جهازًا آمنًا بالنسبة لي، ولا يوجد شخص قد يعرّضني للخطر إذا رأى إجاباتي أو هذا التقرير.</span></label>
+      <label class="checkline hidden" id="jointConsentLine" style="margin-top:9px"><input type="checkbox" id="jointConsent"><span><strong>نوافق نحن الاثنين على الاستبيان المشترك.</strong><br><span class="smallprint">نعلم أن الإجابات والنتائج ستظهر للطرفين، ويمكن لأي طرف التوقف أو تخطي سؤال في أي وقت.</span></span></label>
+      <p class="smallprint">لا تُرسل الإجابات إلى خادم ولا تُحفظ تلقائيًا. الطباعة والتنزيل ينشئان ملفًا على الجهاز. في المسار المشترك، لا تدخلا معلومات لا توافقان على مشاركتها.</p>
+      <div class="actions"><span></span><button class="btn btn-primary" id="startBtn" type="button">ابدأ الاستكشاف ←</button></div>
+    </section>
+
+    <section class="panel hidden" id="step1">
+      <div class="section-head"><div><h2 id="safetyTitle">أولًا: الأمان قبل جودة العلاقة</h2><p id="safetySubtitle">هذه الأسئلة لها أولوية على أي مؤشر آخر. أجب بحرية، ويمكنك التوقف.</p></div><span class="pill red" id="safetyPill">فحص أمان</span></div>
+      <div class="notice red"><strong>تنبيه مهم:</strong> إذا كنت في خطر مباشر الآن، لا تنتظر إكمال الاستبيان. ابتعد إلى مكان آمن إن أمكن، وتواصل مع الطوارئ المحلية أو شخص موثوق. لا تواجه الطرف الآخر بسبب إجابة في هذا الاستبيان إذا كان ذلك قد يزيد الخطر.</div>
+      <div id="safetyQuestions" class="q-list"></div>
+      <div id="jointSafetyFlow" class="hidden"></div>
+      <div class="actions"><button class="btn btn-secondary" data-back="0" type="button">رجوع</button><button class="btn btn-primary" id="safetyContinueBtn" type="button">متابعة إلى العلاقة</button></div>
+    </section>
+
+    <section class="panel hidden" id="step2">
+      <div class="section-head"><div><h2>ثانيًا: كيف تبدو العلاقة من الداخل؟</h2><p id="relationshipSubtitle">اختر الإجابة الأقرب لما يحدث غالبًا خلال الأشهر الأخيرة، لا لما تتمناه.</p></div><span class="pill blue">مؤشرات العلاقة</span></div>
+      <div class="notice blue" id="relationshipNotice">الإجابة «أحيانًا» أو «غير متأكد» ليست فشلًا. لا توجد درجة كلية يمكنها أن تختصر علاقتك.</div>
+      <div id="relationshipQuestions"></div>
+      <h3 class="subsection">سياق اجتماعي قد يؤثر على تجربتك (اختياري)</h3>
+      <p class="hint" id="genderContextHint">اختر ما تواجهه أنت فعلًا؛ لا نفترض أن كل الرجال أو النساء يمرون بالتجربة نفسها.</p>
+      <div id="genderContext" class="choice-grid"></div>
+      <div class="actions"><button class="btn btn-secondary" data-back="1" type="button">رجوع</button><button class="btn btn-primary" data-next="3" type="button">متابعة إلى السياق النفسي</button></div>
+    </section>
+
+    <section class="panel hidden" id="step3">
+      <div class="section-head"><div><h2>ثالثًا: الصحة النفسية والسياق الشخصي</h2><p>الحالة النفسية قد تؤثر على العلاقة، لكنها لا تحدد قيمة الشخص أو استحقاقه للعلاقة.</p></div><span class="pill blue">اختياري بالكامل</span></div>
+      <div class="notice"><strong>قاعدة أساسية:</strong> التشخيص وحده ليس مؤشر خطر ولا سببًا للانفصال. الأهم هو الأعراض الحالية وتأثيرها على الحياة والأمان ووجود دعم مناسب. في المسار المشترك ستظهر المعلومات التي يشاركها كل طرف في التقرير للطرفين؛ يمكن تخطي هذا القسم أو استخدام المسار الفردي عند عدم الارتياح.</div>
+      <div id="healthContent"></div>
+      <div class="actions"><button class="btn btn-secondary" data-back="2" type="button">رجوع</button><button class="btn btn-primary" data-next="4" type="button">متابعة إلى الاستعداد للإصلاح</button></div>
+    </section>
+
+    <section class="panel hidden" id="step4">
+      <div class="section-head"><div><h2>رابعًا: هل توجد رغبة حقيقية في التغيير؟</h2><p>الإصلاح لا يعتمد على الاعتذار وحده؛ بل على سلوك يتغير ويستمر.</p></div><span class="pill green">قابلية الإصلاح</span></div>
+      <div class="notice" id="readinessNotice">أجب بحسب ما شاهدته فعليًا. إذا كنت لا تعرف نية الطرف الآخر، اختر «لا أعرف» بدل التخمين.</div>
+      <div id="readinessQuestions" class="q-list"></div>
+      <div id="needsInputs"></div>
+      <div class="actions"><button class="btn btn-secondary" data-back="3" type="button">رجوع</button><button class="btn btn-primary" id="generateBtn" type="button">اعرض التقرير ←</button></div>
+    </section>
+
+    <section class="panel hidden" id="step5">
+      <div class="report-print-header"><h1>عافية في العلاقات | التقرير الاستكشافي</h1><p>تقرير خاص — ليس تشخيصًا أو توصية آلية بالانفصال</p></div>
+      <div class="section-head no-print"><div><h2>تقرير الاستكشاف</h2><p>اقرأ النتيجة كاملة، ولا تعتمد على لون واحد أو رقم واحد لاتخاذ قرار مصيري.</p></div><span class="pill green">تم إنشاء التقرير محليًا</span></div>
+      <div id="reportContent"></div>
+      <div class="report-actions no-print"><button class="btn btn-primary" id="printBtn" type="button">طباعة / حفظ PDF</button><button class="btn btn-secondary" id="downloadBtn" type="button">تنزيل التقرير TXT</button><button class="btn btn-secondary" id="restartBtn" type="button">بدء استكشاف جديد</button><button class="btn btn-danger" id="clearBtn" type="button">مسح الإجابات</button></div>
+      <div class="notice blue no-print">التقرير يُنشأ داخل المتصفح فقط. في المسار المشترك يكون التقرير مشتركًا ومتاحًا للطرفين. لا يوجد إرسال إلى خادم. انتبه إلى أن الطباعة أو التنزيل يتركان نسخة على الجهاز.</div>
+    </section>
+  </main>
+
+  <footer class="footer">AAFIYA | عَافِيَة • Founder, Project Owner & Developer: Saeed Ahmed Saeed<br>Copyright © 2026 Saeed Ahmed Saeed. All Rights Reserved. <span class="soft">| الإصدار 2.0 — 29 نوفمبر 2026</span><br><button class="mini-btn" type="button" id="sourcesBtn">المراجع العلمية والمنهجية</button></footer>
+</div>
+
+<dialog id="privacyDialog" style="width:min(760px,calc(100% - 24px));border:1px solid #dce3d8;border-radius:18px;padding:22px;color:#213b33;max-height:85vh;overflow:auto">
+  <h2 style="margin-top:0;color:#173f35">الخصوصية والمنهجية وحدود الأداة</h2>
+  <p>تعمل تعمل هذه الصفحة محليًا داخل المتصفح ولا ترسل إجابات الاستبيان إلى خادم ولا تحفظها تلقائيًا. تبقى الإجابات في ذاكرة الصفحة أثناء الجلسة وتُمسح عند إعادة التحميل أو استخدام زر المسح.</p>
+  <p>التقرير الذي تطبعه أو تنزله يصبح ملفًا على جهازك، وقد يطلع عليه شخص آخر لديه وصول إلى الجهاز. لا تستخدم هذه الأداة على جهاز تراقبه جهة أخرى أو إذا كان ظهور التقرير قد يعرّضك للخطر.</p>
+  <p>هذه أسئلة استكشافية من إعداد عافية، وليست نسخة من Gottman Relationship Checkup أو PREPARE/ENRICH أو CSI، وليست أداة مقننة أو مختبرة على عينة معيارية. في الوضع المشترك يطّلع كل طرف على إجابات الآخر؛ وقد يؤثر ذلك في الإجابات اللاحقة، لذلك يكون هذا الوضع أداة حوار مشتركة لا قياسًا مستقلًا للتوافق. لا تستخدم النتائج لتشخيص اضطراب نفسي أو تحديد صلاحية شخص للزواج أو التنبؤ بالطلاق.</p>
+  <p>الاختلاف بين الجنسين أو الأدوار الاجتماعية قد يشكل ضغطًا على تجربة الفرد، لكن الأداة لا تفترض أن الرجال أو النساء يتصرفون بطريقة واحدة. معايير الأمان والاحترام والرضا والاختيار واحدة للجميع.</p>
+  <p>إذا كان هناك عنف أو تهديد أو سيطرة قسرية أو خوف من الانتقام، لا تستخدم الاستبيان المشترك ولا تجعل جلسة المصالحة المشتركة خيارك الأول. اطلب دعمًا فرديًا متخصصًا وخطة أمان. في الخطر المباشر تواصل مع الطوارئ المحلية أو جهة حماية موثوقة.</p>
+  <div style="display:flex;justify-content:flex-end"><button class="btn btn-primary" id="closePrivacy" type="button">إغلاق</button></div>
+</dialog>
+
+<dialog id="sourcesDialog" style="width:min(820px,calc(100% - 24px));border:1px solid #dce3d8;border-radius:18px;padding:22px;color:#213b33;max-height:85vh;overflow:auto">
+  <h2 style="margin-top:0;color:#173f35">المراجع العلمية التي استرشد بها التصميم</h2>
+  <p class="smallprint">المراجع توجه المجالات والأسئلة ومبادئ الأمان. لا تعني أن هذه الأداة أو درجاتها مصادق عليها من الجهات المذكورة.</p>
+  <ol class="ref-list">
+    <li><a href="https://www.who.int/publications/i/item/9789241548595" target="_blank" rel="noopener">World Health Organization — Health care for women subjected to intimate partner violence or sexual violence: clinical handbook.</a></li>
+    <li><a href="https://www.who.int/news-room/fact-sheets/detail/violence-against-women" target="_blank" rel="noopener">WHO — Violence against women: prevalence estimates and definitions.</a></li>
+    <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/index.php/recommendation/intimate-partner-violence-and-abuse-of-elderly-or-vulnerable-adults-screening" target="_blank" rel="noopener">USPSTF — Intimate Partner Violence Screening, recommendation dated 24 June 2025.</a></li>
+    <li><a href="https://www.gottman.com/couples/checkup/" target="_blank" rel="noopener">The Gottman Institute — Relationship Checkup: the partners complete their questionnaires separately; the tool is intended to be used with a clinician.</a></li>
+    <li><a href="https://www.gottman.com/gottman-assessment/" target="_blank" rel="noopener">The Gottman Assessment — individual self-assessment, with an option to invite a partner and receive separate results.</a></li>
+    <li><a href="https://www.prepare-enrich.com/the-assessment/" target="_blank" rel="noopener">PREPARE/ENRICH — relationship domains including communication, conflict, finances, intimacy, parenting, roles, health, culture and family.</a></li>
+    <li><a href="https://www.prepare-enrich.com/faq/" target="_blank" rel="noopener">PREPARE/ENRICH FAQ — each partner completes the assessment separately to reduce influence between responses.</a></li>
+    <li><a href="https://www.nice.org.uk/guidance/ng116" target="_blank" rel="noopener">NICE NG116 — PTSD: recognition, assessment and evidence-based treatment.</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/18179329/" target="_blank" rel="noopener">Funk & Rogge (2007) — Testing the ruler with item response theory: the Couples Satisfaction Index.</a></li>
+    <li><a href="https://www.nice.org.uk/guidance/cg185/chapter/Recommendations" target="_blank" rel="noopener">NICE — Bipolar disorder: assessment should consider mood history, functioning, psychosocial stressors, comorbidity, treatment and recovery goals.</a></li>
+    <li><a href="https://www.nice.org.uk/guidance/cg78" target="_blank" rel="noopener">NICE — Borderline personality disorder: recognition and management; treatment planning considers impairment, motivation, support and structured care.</a></li>
+    <li><a href="https://www.nice.org.uk/guidance/ng116" target="_blank" rel="noopener">NICE — Post-traumatic stress disorder: recognition, assessment and treatment.</a></li>
+  </ol>
+  <p><strong>منهجية عافية:</strong> أسئلة سلوكية لا تحوّل التشخيص إلى علامة خطر، ولا تدمج المجالات في رقم كلي. المسار الفردي يعكس إجابة المشارك وحده. المسار المشترك يجعل كل طرف يجيب عن نفسه ويعرض الإجابتين معًا، مع مقارنة وصفية للفروق؛ وهو تصميم تشاركي للحوار وليس بديلًا عن التقييمات الفردية المستقلة المعتمدة. نتائج مجالات العلاقة وصفية وغير معيارية. يجب مراجعة المحتوى دوريًا بواسطة مختصين مؤهلين، واختبار وضوحه وسلامته قبل استخدامه في خدمات سريرية أو اتخاذ قرارات علاجية.</p>
+  <div style="display:flex;justify-content:flex-end"><button class="btn btn-primary" id="closeSources" type="button">إغلاق</button></div>
+</dialog>
+
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const state={step:0,mode:'individual',stage:'dating',genderA:'',genderB:'',duration:'',startedAt:null,safety:{individual:{},A:{},B:{}},jointSafetyPassed:false,safetyStopped:false,participants:{A:{ratings:{},context:[],conditions:[],status:'',support:'',impact:'',acute:'skip',readiness:{},need:''},B:{ratings:{},context:[],conditions:[],status:'',support:'',impact:'',acute:'skip',readiness:{},need:''}},answers:{}};
+const ratingOptions=[['1','أبدًا'],['2','نادرًا'],['3','أحيانًا'],['4','غالبًا'],['5','دائمًا'],['na','غير متأكد / لا ينطبق']];
+const safetyOptions=[['yes','نعم'],['no','لا'],['unsure','غير متأكد'],['skip','أفضل عدم الإجابة']];
+const shortOptions=[['yes','نعم'],['part','جزئيًا'],['no','لا'],['unknown','لا أعرف']];
+const conditions=['الاكتئاب أو اضطرابات المزاج الاكتئابية','الاضطراب ثنائي القطب','اضطرابات القلق أو نوبات الهلع','الوسواس القهري','اضطراب ما بعد الصدمة أو آثار الصدمات','اضطراب الشخصية الحدية أو تشخيص آخر من اضطرابات الشخصية','اضطراب فرط الحركة وتشتت الانتباه (ADHD)','طيف التوحد','اضطرابات ذهانية أو الفصام','اضطرابات الأكل','اضطرابات تعاطي الكحول أو المواد','اضطراب القمار أو سلوك إدماني آخر','اضطرابات النوم المؤثرة على الحياة','حالة أخرى صرّح بها مختص'];
+const safetyQs=[
+{id:'s_phys',text:'هل تعرضت في هذه العلاقة لاعتداء جسدي أو تهديد جدي بإيذائك؟'},
+{id:'s_sex',text:'هل حدث ضغط أو إكراه على فعل جنسي أو تجاهل لرفضك أو موافقتك؟'},
+{id:'s_choke',text:'هل حدث خنق أو ضغط على الرقبة أو استخدام سلاح أو تهديد به؟'},
+{id:'s_control',text:'هل يمنعك الطرف الآخر من الخروج أو التواصل أو العمل أو الوصول إلى المال أو الرعاية الصحية بصورة قسرية؟'},
+{id:'s_stalk',text:'هل يلاحقك أو يراقبك أو يفتش هاتفك أو يهددك أو يبتزك بصورة تجعلك تخاف؟'},
+{id:'s_humiliate',text:'هل تتعرض لإهانة أو تحقير أو تخويف أو تهديد متكرر يجعلك تشعر أنك غير آمن نفسيًا؟'},
+{id:'s_fear',text:'هل تغيّر سلوكك أو تخفي رأيك لأنك تخشى رد فعل الطرف الآخر؟'},
+{id:'s_now',text:'هل يوجد خطر مباشر أو تهديد وشيك على سلامتك الآن؟'}
+];
+const commonDomains=[
+{key:'respect',title:'الاحترام والحدود',items:['أستطيع التعبير عن رأيي أو الاختلاف دون إهانة أو تخويف.','يحترم الطرف الآخر كلمة «لا» وحدودي الشخصية وخصوصيتي.','أستطيع الاحتفاظ بمساحتي وصداقاتي وقراراتي دون سيطرة أو عقاب.','لا يستخدم أي منا المال أو الصمت أو التهديد وسيلة لمعاقبة الآخر أو التحكم فيه.']},
+{key:'communication',title:'التواصل والفهم',items:['يستمع كل منا للآخر دون مقاطعة متعمدة أو سخرية.','نستطيع التعبير عن الاحتياجات بوضوح بدل التلميح أو الاختبار.','أشعر أن مشاعري تُؤخذ بجدية حتى عند اختلاف وجهات النظر.','نستطيع الحديث عن موضوع حساس دون تحويله إلى اتهامات عامة للشخصية.']},
+{key:'conflict',title:'إدارة الخلاف والإصلاح',items:['يمكننا الاختلاف دون سب أو تهديد أو تكسير أو تخويف.','إذا احتجنا إلى تهدئة، نتفق على العودة للحوار بدل استخدام الصمت للعقاب.','بعد الخلاف تحدث محاولة واضحة للإصلاح وتغيير السلوك، لا مجرد اعتذار.','نستطيع تحديد المشكلة والتفاوض على حل ومراجعة ما اتفقنا عليه.']},
+{key:'trust',title:'الثقة والصدق',items:['أشعر أن الكلام والأفعال متسقان بدرجة معقولة.','يمكننا مناقشة الأمور المهمة دون خداع متعمد أو إخفاء مؤثر.','لا نستخدم التفتيش أو كلمات المرور أو المراقبة كشرط لإثبات الحب.','يمكن الاعتراف بالخطأ أو طلب التوضيح دون خوف من الانتقام.']},
+{key:'connection',title:'الارتباط العاطفي والحميمية',items:['أشعر بالتقدير والاهتمام المتبادل في الحياة اليومية.','تُحترم رغبات كل طرف وحدوده في التقارب الجسدي والحميمي.','نستطيع الحديث عن الاحتياجات العاطفية والحميمية دون ضغط أو إذلال.','يوجد توازن بين الوقت المشترك والمساحة الفردية لكل طرف.']},
+{key:'fairness',title:'الإنصاف وتوازن القوة',items:['تؤخذ احتياجات كل طرف في الاعتبار عند اتخاذ القرارات.','لا يحتكر طرف واحد القرار أو يفرض قواعد لا يلتزم بها هو نفسه.','يمكن لكل منا رفض طلب أو تغيير رأيه دون عقوبة أو تهديد.','يشعر كل طرف أن مساهمته وجهده محل تقدير.']},
+{key:'digital',title:'الخصوصية والحدود الرقمية',items:['لدينا اتفاق واضح حول الخصوصية واستخدام الهاتف ووسائل التواصل.','لا نستخدم الصور أو الرسائل الخاصة للضغط أو التهديد أو الابتزاز.','نتفق على حدود مقبولة للتواصل مع الآخرين عبر الإنترنت.','لا تتحول مشاركة الموقع أو كلمات المرور إلى شرط قسري للثقة.']}
+];
+const stageDomains={
+ dating:[
+ {key:'intentions',title:'وضوح النية والتوافق',items:['لدينا فهم واضح لطبيعة العلاقة وما يريده كل طرف منها.','نتحدث بصراحة عن الالتزام والحدود والتوقعات بدل ترك الأمور غامضة.','توجد مساحة لمناقشة الاختلاف في القيم ونمط الحياة دون ضغط.','أستطيع التريث أو إنهاء العلاقة دون تهديد أو ابتزاز.']},
+ {key:'life',title:'الاستقلال والدوائر الاجتماعية',items:['يحترم كل طرف وقت الآخر وعمله وأسرته وأصدقاءه.','لا تُستخدم الغيرة أو التهديد أو الاختفاء المتعمد للتحكم في العلاقة.','أشعر أن العلاقة تضيف إلى حياتي ولا تعزلني عن مصادر دعمي.','نتفق على حدود واضحة للتواصل والخصوصية والالتزام.']},
+ {key:'compatibility',title:'التوافق القيمي ونمط الحياة',items:['ناقشنا القيم الدينية أو الثقافية المهمة لكل منا دون فرض.','لدينا تصور واقعي حول العمل والطموح وأسلوب الحياة.','نستطيع تسمية الاختلافات الجوهرية بدل تجاهلها خوفًا من فقد العلاقة.']}
+ ],
+ engaged:[
+ {key:'future',title:'الاستعداد للحياة المشتركة',items:['تحدثنا بوضوح عن الإنجاب وتربية الأطفال أو عدم الرغبة فيهما.','ناقشنا السكن والعمل والأدوار المنزلية وتوقعات كل طرف بعد الزواج.','لدينا تصور متقارب حول القيم والدين ونمط الحياة والقرارات الكبرى.','نعرف ما الذي يحتاج إلى اتفاق قبل الزواج وما الذي يمكن التفاوض عليه لاحقًا.']},
+ {key:'finance',title:'المال والأهل والمسؤوليات',items:['ناقشنا الدخل والديون والالتزامات المالية بشفافية كافية.','اتفقنا على حدود تدخل الأهل وحماية خصوصية البيت.','توزيع المسؤوليات متفق عليه وقابل للمراجعة، وليس مفروضًا من طرف واحد.','ناقشنا إدارة المصروفات والادخار والطوارئ والالتزامات تجاه الأسرة الممتدة.']},
+ {key:'parenting',title:'الأطفال والقرارات الإنجابية',items:['تحدثنا عن توقيت الإنجاب والتوقعات والاختلافات المحتملة.','ناقشنا أساليب التربية والتعليم والانضباط والرعاية.','نحترم أن القرارات المتعلقة بالجسد والإنجاب تحتاج إلى موافقة حرة ومعلومات واضحة.']},
+ {key:'readiness',title:'الاستعداد النفسي والعملي',items:['لا أعتمد على افتراض أن الزواج سيغيّر سلوكًا مؤذيًا أو خلافًا جوهريًا.','أستطيع تأجيل الزواج إذا ظهرت مسألة أساسية لم تُحل.','نعرف كيف سنطلب المساعدة إذا واجهتنا صعوبات بعد الزواج.']}
+ ],
+ married:[
+ {key:'partnership',title:'الشراكة اليومية والأدوار',items:['توزيع المسؤوليات المنزلية ورعاية الأطفال (إن وجدوا) منصف ومُتفق عليه.','نتخذ القرارات الأسرية المهمة بالتشاور لا بالفرض أو التهديد.','يمكن لكل طرف طلب المساندة دون التقليل من احتياجاته.','نراجع توزيع الأدوار عندما تتغير ظروف العمل أو الصحة أو الأسرة.']},
+ {key:'familyfinance',title:'المال والأسرة والأبناء',items:['نتعامل مع الدخل والديون والمصروفات بدرجة مناسبة من الشفافية.','نضع حدودًا محترمة لتدخل الأهل والأقارب في قرارات الزواج.','نتشارك مسؤولية الأبناء والتربية أو نناقش هذه المسؤوليات بوضوح.','لدينا طريقة متفق عليها للتعامل مع الأزمات المالية والقرارات الكبيرة.']},
+ {key:'intimacy',title:'القرب والحميمية عبر مراحل الزواج',items:['يمكننا الحديث عن تغير الاحتياجات العاطفية والجسدية دون لوم أو ضغط.','نحترم الموافقة والخصوصية والاختلاف في الرغبة والاحتياج.','نستطيع طلب المساعدة الطبية أو النفسية عند وجود مشكلة تؤثر على الحميمية.']},
+ {key:'parenting_married',title:'التربية والتحولات الأسرية',items:['نتعامل مع اختلافات التربية بالحوار ولا نضع الأطفال وسط الخلاف.','نتفق على القرارات المتعلقة بالتعليم والصحة والانضباط.','نمنح العلاقة وقتًا واهتمامًا مع مراعاة مسؤوليات الأسرة.']}
+ ],
+ rebuilding:[
+ {key:'accountability',title:'تحمل المسؤولية والتغيير',items:['تم الاعتراف بأسباب الضرر دون إنكار أو لوم الطرف المتأذي.','أرى تغيّرًا سلوكيًا ملموسًا ومتكررًا، وليس وعودًا وقت الخوف من الفقد.','توجد حدود واضحة تمنع تكرار السلوك الذي أدى إلى الانفصال أو الأذى.','يقبل كل طرف نتائج أفعاله ولا يطالب بالمسامحة الفورية.']},
+ {key:'retrust',title:'إعادة بناء الثقة',items:['يمكن الحديث عن الماضي دون ترهيب أو انتقام أو ضغط على المسامحة.','الطرف المتضرر لديه حرية حقيقية في التريث أو الرفض أو المغادرة.','العودة لا تعتمد على الخوف من الوحدة أو الضغوط الأسرية فقط.','توجد شفافية متفق عليها تحترم الخصوصية ولا تتحول إلى مراقبة قسرية.']},
+ {key:'repair_plan',title:'خطة الإصلاح والحدود',items:['حددنا سلوكيات ملموسة يجب أن تتوقف وأخرى نحتاج إلى بنائها.','اتفقنا على كيفية التعامل مع الانتكاس أو تكرار المشكلة.','توجد فترة مراجعة واقعية، مع حق كل طرف في إعادة تقييم قراره.']}
+ ]
+};
+const readinessQs=[
+{id:'problem',text:'هل يستطيع كل طرف تحديد المشكلة الأساسية بوضوح بدل الاكتفاء بالاتهام أو التعميم؟'},
+{id:'account',text:'هل يتحمل كل طرف مسؤوليته عن سلوكه دون إلقاء اللوم كله على الآخر؟'},
+{id:'action',text:'هل توجد أفعال متكررة تثبت التغيير، وليس اعتذارات أو وعودًا فقط؟'},
+{id:'help',text:'هل يوجد استعداد لطلب مساعدة متخصصة عند الحاجة؟'},
+{id:'free',text:'هل يستطيع كل طرف اتخاذ قرار الاستمرار أو التريث أو الانفصال دون تهديد أو إجبار؟'}
+];
+const stageNames={dating:'تعارف أو ارتباط عاطفي',engaged:'خطوبة أو استعداد للزواج',married:'زواج',rebuilding:'انفصال أو محاولة العودة'};
+const contextCommon=['ضغط مالي أو اقتصادي مشترك','تدخل الأهل أو الأقارب في قرارات العلاقة','اختلاف العادات أو القيم أو الخلفية الثقافية','مسؤوليات الرعاية أو الأبناء أو أفراد الأسرة','صعوبة حماية الخصوصية الرقمية أو المساحة الشخصية'];
+const contextByGender={
+ 'ذكر':['توقعات أن أكون المعيل الأساسي أو أتحمل العبء المالي وحدي','ضغط اجتماعي لكبت المشاعر أو عدم طلب المساعدة','ربط الاحترام أو قيمة الشخص بالدخل أو القدرة على الإنفاق','توقعات عائلية محددة بشأن دور الزوج أو السكن أو الإنفاق','ضغط مرتبط بصورة الرجولة أو الأداء الجنسي','صعوبة إظهار الضعف أو طلب دعم نفسي دون وصمة'],
+ 'أنثى':['توقعات الحمل أو الإنجاب أو القرارات الإنجابية','توقعات الأعمال المنزلية أو الرعاية غير المتوازنة','ضغط اجتماعي يتعلق بالسمعة أو الحدود أو قرار الانفصال','قيود على الاستقلال المالي أو العمل أو التنقل أو الخصوصية','ضغط متعلق بصورة الجسد أو الأداء الجنسي','توقعات عائلية محددة بشأن دور الزوجة أو الأم']
+};
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function renderOptions(container,options,name,mode='radio'){const el=typeof container==='string'?$(container):container;el.innerHTML=options.map(([v,l])=>`<label class="choice"><input type="${mode}" name="${name}" value="${esc(v)}"><span>${esc(l)}</span></label>`).join('');}
+function getVal(name){return document.querySelector(`input[name="${name}"]:checked`)?.value??'';}
+function getChecks(name){return $$(`input[name="${name}"]:checked`).map(x=>x.value);}
+function domainsForStage(){return [...commonDomains,...stageDomains[state.stage]];}
+function renderSafetyIndividual(){
+ $('#safetyTitle').textContent='أولًا: الأمان قبل جودة العلاقة';$('#safetySubtitle').textContent='هذه الأسئلة لها أولوية على أي مؤشر آخر. يمكنك اختيار «أفضل عدم الإجابة».';$('#safetyPill').textContent='فحص أمان فردي';
+ $('#jointSafetyFlow').classList.add('hidden');$('#safetyQuestions').classList.remove('hidden');
+ $('#safetyQuestions').innerHTML=safetyQs.map(q=>`<div class="q-card"><p class="q-title">${esc(q.text)}</p><div class="radio-row" id="${q.id}"></div></div>`).join('');
+ safetyQs.forEach(q=>renderOptions('#'+q.id,safetyOptions,q.id));
+ $('#safetyContinueBtn').textContent='متابعة إلى العلاقة';
+}
+function renderJointSafety(){
+ $('#safetyTitle').textContent='فحص أمان فردي قبل الاستبيان المشترك';$('#safetySubtitle').textContent='يجيب كل طرف وحده بالتناوب بينما لا ينظر الطرف الآخر إلى الشاشة. لا تظهر تفاصيل هذه الإجابات في التقرير المشترك. لا يوفر التطبيق حسابات منفصلة أو حاجز سرية تقنيًا؛ لا تستخدما هذا المسار إذا كان هناك احتمال مراقبة أو ضغط.';$('#safetyPill').textContent='فحص خاص للطرفين';
+ $('#safetyQuestions').classList.add('hidden');$('#jointSafetyFlow').classList.remove('hidden');
+ state.safetyTurn='A';state.safety.A={};state.safety.B={};
+ drawJointSafetyTurn('A');$('#safetyContinueBtn').classList.add('hidden');
+}
+function drawJointSafetyTurn(person){
+ const label=person==='A'?'الطرف الأول':'الطرف الثاني';
+ $('#jointSafetyFlow').innerHTML=`<div class="safety-person-head"><strong>${label}</strong><p class="smallprint" style="margin:4px 0 0">يرجى أن يبتعد الطرف الآخر عن الشاشة. أجب عن واقع تجربتك، ثم اضغط «انتهاء الإجابات الخاصة».</p></div><div id="jointSafetyQs" class="q-list"></div><div class="actions"><button class="btn btn-primary" id="finishPrivateSafety" type="button">انتهاء الإجابات الخاصة ←</button></div>`;
+ $('#jointSafetyQs').innerHTML=safetyQs.map(q=>`<div class="q-card"><p class="q-title">${esc(q.text)}</p><div class="radio-row" id="private_${person}_${q.id}"></div></div>`).join('');
+ safetyQs.forEach(q=>renderOptions('#private_'+person+'_'+q.id,safetyOptions,`private_${person}_${q.id}`));
+ $('#finishPrivateSafety').addEventListener('click',()=>finishJointSafetyTurn(person));
+}
+function finishJointSafetyTurn(person){
+ const vals=Object.fromEntries(safetyQs.map(q=>[q.id,getVal(`private_${person}_${q.id}`)||'skip']));
+ state.safety[person]=vals;
+ // Any affirmative, uncertain, or skipped safety item makes shared completion inappropriate.
+ const cleared=safetyQs.every(q=>vals[q.id]==='no');
+ if(!cleared){state.safetyStopped=true;renderJointSafetyStop();return;}
+ if(person==='A'){
+   const passed=confirm('انتهى الطرف الأول من فحص الأمان الخاص. أخفينا شاشة إجاباته. مرّر الجهاز للطرف الثاني فقط إذا كان ذلك آمنًا، ثم اضغط موافق.');
+   if(!passed){state.safetyStopped=true;renderJointSafetyStop();return;}
+   drawJointSafetyTurn('B');
+ }else{
+   state.jointSafetyPassed=true;
+   $('#jointSafetyFlow').innerHTML='<div class="result-banner"><span class="pill green">اكتمل الفحص المبدئي</span><h3>يمكنكما الانتقال للاستبيان المشترك</h3><p>لم تظهر إجابات إيجابية أو غير محسومة في فحص الأمان الذي أجراه كل طرف على حدة. هذا لا يثبت خلو العلاقة من العنف أو السيطرة؛ يظل لأي طرف حق التوقف أو الانتقال للمسار الفردي في أي وقت.</p></div>';
+   $('#safetyContinueBtn').classList.remove('hidden');$('#safetyContinueBtn').textContent='بدء الأسئلة المشتركة ←';
+ }
+}
+function renderJointSafetyStop(){
+ $('#jointSafetyFlow').innerHTML=`<div class="result-banner danger"><span class="pill red">توقف عن المسار المشترك</span><h3>الاستبيان المشترك ليس الخيار المناسب الآن</h3><p>لم نستكمل فحص الأمان المبدئي للطرفين. لذلك لن نعرض مقارنة مشتركة أو نكشف أي إجابة خاصة. يمكن لكل طرف استخدام الاستبيان الفردي على جهاز آمن، أو طلب دعم متخصص بصورة منفردة.</p></div><div class="callout red"><strong>مهم:</strong> لا تسأل الطرف الآخر عن سبب التوقف ولا تواجهه إذا كان ذلك قد يزيد الخطر. لا يعني التوقف أن التطبيق أصدر حكمًا على العلاقة؛ بل إن الأمان وحرية الإجابة شرط أساسي للمشاركة.</div><div class="actions"><button class="btn btn-secondary" id="backToMode" type="button">العودة واختيار الاستبيان الفردي</button></div>`;
+ $('#safetyContinueBtn').classList.add('hidden');
+ $('#backToMode').addEventListener('click',()=>{state.safetyStopped=false;state.mode='individual';$('input[name="assessmentMode"][value="individual"]').checked=true;updateModeUI();showStep(0);});
+}
+function ratingRadios(name){return `<div class="q-options">${ratingOptions.map(([v,l])=>`<label><input type="radio" name="${name}" value="${v}"><span>${esc(l)}</span></label>`).join('')}</div>`;}
+function renderRatingQuestions(){
+ const personLabelA=state.genderA==='ذكر'?'الطرف الأول • ذكر':'الطرف الأول • أنثى';
+ const personLabelB=state.genderB==='ذكر'?'الطرف الثاني • ذكر':'الطرف الثاني • أنثى';
+ const html=domainsForStage().map((d,di)=>`<h3 class="subsection">${di+1}. ${esc(d.title)}</h3><div class="q-list">${d.items.map((q,qi)=>{
+  const id=`${d.key}_${qi}`;
+  if(state.mode==='individual')return `<div class="q-card"><p class="q-title">${esc(q)}</p>${ratingRadios('rel_A_'+id)}</div>`;
+  return `<div class="q-card"><p class="q-title">${esc(q)}</p><div class="pair-response"><div class="pair-person"><div class="pair-person-title">${esc(personLabelA)}</div>${ratingRadios('rel_A_'+id)}</div><div class="pair-person"><div class="pair-person-title">${esc(personLabelB)}</div>${ratingRadios('rel_B_'+id)}</div></div></div>`;
+ }).join('')}</div>`).join('');
+ $('#relationshipQuestions').innerHTML=html;
+ $('#relationshipSubtitle').textContent=state.mode==='joint'?'يجيب كل طرف عن كل عبارة من وجهة نظره. ستظهر الإجابتان معًا في التقرير المشترك؛ الاختلاف ليس مسابقة ولا يحدد من هو الصحيح.':'اختر الإجابة الأقرب لما يحدث غالبًا خلال الأشهر الأخيرة، لا لما تتمناه.';
+ $('#relationshipNotice').textContent=state.mode==='joint'?'في المسار المشترك، كل طرف يختار إجابته بنفسه، ويطّلع الطرفان على الإجابات. إذا شعرت بعدم الارتياح، توقف أو انتقل للمسار الفردي. لا توجد درجة كلية للعلاقة.':'الإجابة «أحيانًا» أو «غير متأكد» ليست فشلًا. لا توجد درجة كلية يمكنها أن تختصر علاقتك.';
+}
+function contextOptionsForGender(g){return [...contextCommon,...(contextByGender[g]||[])];}
+function renderGenderContext(){
+ if(state.mode==='individual'){
+  const opts=contextOptionsForGender(state.genderA);
+  $('#genderContextHint').textContent=`اختر ما تواجهه أنت فعلًا في سياق كونك ${state.genderA}. هذه أمثلة سياقية لا افتراضات عن كل الرجال أو النساء.`;
+  $('#genderContext').innerHTML=opts.map(c=>`<label class="choice"><input type="checkbox" name="context_A" value="${esc(c)}"><span>${esc(c)}</span></label>`).join('');
+ }else{
+  $('#genderContextHint').textContent='يختار كل طرف الضغوط التي يواجهها بنفسه. ستظهر اختيارات الطرفين في التقرير المشترك.';
+  $('#genderContext').innerHTML=['A','B'].map(p=>{const g=p==='A'?state.genderA:state.genderB;const label=p==='A'?'الطرف الأول':'الطرف الثاني';return `<div class="person-panel"><span class="person-label">${label} • ${g}</span><div class="choice-grid">${contextOptionsForGender(g).map(c=>`<label class="choice"><input type="checkbox" name="context_${p}" value="${esc(c)}"><span>${esc(c)}</span></label>`).join('')}</div></div>`;}).join('');
+ }
+}
+function renderHealthPerson(person,label,gender){
+ return `<div class="person-panel"><span class="person-label">${label} • ${gender}</span><h3>السياق النفسي والصحي الشخصي</h3><div class="field"><label>هل توجد حالة مشخصة أو أعراض تستحق الاستكشاف؟ (اختياري)</label><div id="conditions_${person}" class="choice-grid">${conditions.map(c=>`<label class="choice"><input type="checkbox" name="condition_${person}" value="${esc(c)}"><span>${esc(c)}</span></label>`).join('')}</div><small>اختر فقط ما تعرفه عن نفسك. لا يلزم مشاركة أي معلومة لا ترغب في عرضها.</small></div><div class="field"><label for="status_${person}">كيف تصف وضعك الحالي؟</label><select id="status_${person}"><option value="لم أحدد / أفضل عدم الإجابة">لم أحدد / أفضل عدم الإجابة</option><option value="تشخيص معروف ومستقر غالبًا">لدي تشخيص معروف، والحالة مستقرة غالبًا</option><option value="أعراض متغيرة">الأعراض تتغير من فترة لأخرى</option><option value="أعراض نشطة تؤثر على الحياة">الأعراض نشطة وتؤثر على حياتي اليومية</option><option value="أشتبه ولا يوجد تقييم">أشتبه في وجود مشكلة، لكن لم أحصل على تقييم</option><option value="لا أعرف">لا أعرف</option></select></div><div class="field"><label for="support_${person}">هل تتلقى دعمًا أو متابعة مناسبة؟</label><select id="support_${person}"><option value="لم أحدد / أفضل عدم الإجابة">لم أحدد / أفضل عدم الإجابة</option><option value="نعم، متابعة منتظمة">نعم، متابعة منتظمة أو خطة دعم</option><option value="دعم متقطع">دعم متقطع</option><option value="لا، لكن أرغب في المساعدة">لا، لكن أرغب في طلب المساعدة</option><option value="لا أحتاج حاليًا حسب تقييمي">لا أحتاج حاليًا حسب تقييمي</option></select></div><div class="field"><label for="impact_${person}">إلى أي مدى تؤثر حالتك أو أعراضك على العلاقة؟</label><select id="impact_${person}"><option value="لم أحدد / أفضل عدم الإجابة">لم أحدد / أفضل عدم الإجابة</option><option value="لا تأثير واضح">لا يوجد تأثير واضح</option><option value="تأثير بسيط">تأثير بسيط</option><option value="تأثير متوسط">تأثير متوسط</option><option value="تأثير كبير أو متكرر">تأثير كبير أو متكرر</option><option value="لا أعرف">لا أعرف</option></select></div><div class="field"><label for="acute_${person}">هل توجد أزمة نفسية حادة حاليًا؟</label><select id="acute_${person}"><option value="skip">أفضل عدم الإجابة</option><option value="no">لا</option><option value="unsure">غير متأكد</option><option value="yes">نعم</option></select><small>مثل خطر وشيك على النفس أو الآخرين، أو فقدان واضح للاتصال بالواقع، أو عجز شديد عن الحفاظ على السلامة. هذا ليس تشخيصًا.</small></div></div>`;
+}
+function renderHealth(){
+ if(state.mode==='individual'){
+  $('#healthContent').innerHTML=renderHealthPerson('A','إجاباتك الشخصية',state.genderA)+`<div class="notice blue"><strong>معلومة عن الطرف الآخر (اختيارية):</strong> يمكنك الإشارة فقط إلى تشخيص صرّح به لك الطرف الآخر بنفسه. لا تستنتج تشخيصًا من السلوك.</div><div class="person-panel"><div class="field"><label>حالات أخبرك الطرف الآخر بأنه شُخّص بها</label><div id="conditions_partner" class="choice-grid">${conditions.map(c=>`<label class="choice"><input type="checkbox" name="condition_partner" value="${esc(c)}"><span>${esc(c)}</span></label>`).join('')}</div></div><div class="field"><label for="partnerStatus">ما الذي تعرفه عن وضعه الحالي؟</label><select id="partnerStatus"><option>لا أعرف / أفضل عدم الإجابة</option><option>مستقر غالبًا مع دعم</option><option>أعراض متغيرة</option><option>أعراض نشطة تؤثر على الحياة</option><option>لا يتلقى دعمًا رغم وجود صعوبات</option></select></div><div class="field"><label for="partnerImpact">بحسب ما تعرفه، هل تؤثر الحالة على العلاقة؟</label><select id="partnerImpact"><option>لا أعرف / أفضل عدم الإجابة</option><option>لا يوجد تأثير واضح</option><option>تأثير بسيط</option><option>تأثير متوسط</option><option>تأثير كبير أو متكرر</option></select></div></div>`;
+ }else{
+  $('#healthContent').innerHTML=`<div class="notice blue">في هذا المسار، يكتب كل طرف عن نفسه فقط. ستُعرض إجاباتكما في التقرير المشترك. لا يختار أي طرف تشخيصًا أو حالة للطرف الآخر. يمكنكما تخطي أي سؤال غير مريح.</div>`+renderHealthPerson('A','الطرف الأول',state.genderA)+renderHealthPerson('B','الطرف الثاني',state.genderB);
+ }
+}
+function renderReadiness(){
+ if(state.mode==='individual'){
+  $('#readinessQuestions').innerHTML=readinessQs.map((q,i)=>`<div class="q-card"><p class="q-title">${i+1}. ${esc(q.text)}</p><div class="q-options compact">${shortOptions.map(([v,l])=>`<label><input type="radio" name="r_${q.id}" value="${v}"><span>${esc(l)}</span></label>`).join('')}</div></div>`).join('');
+  $('#needsInputs').innerHTML=`<div class="field" style="margin-top:15px"><label for="need_A">ما أكثر شيء تحتاجه الآن لتشعر بوضوح أكبر؟ (اختياري)</label><textarea id="need_A" placeholder="مثال: اتفاق واضح على الحدود، التوقف عن الإهانة، وضوح مالي، متابعة علاجية، حوار هادئ..."></textarea></div>`;
+  $('#readinessNotice').textContent='أجب من وجهة نظرك أنت. إذا كنت لا تعرف نية الطرف الآخر، اختر «لا أعرف» بدل التخمين.';
+ }else{
+  $('#readinessQuestions').innerHTML=readinessQs.map((q,i)=>`<div class="q-card"><p class="q-title">${i+1}. ${esc(q.text)}</p><div class="pair-response"><div class="pair-person"><div class="pair-person-title">الطرف الأول</div><div class="q-options compact">${shortOptions.map(([v,l])=>`<label><input type="radio" name="r_A_${q.id}" value="${v}"><span>${esc(l)}</span></label>`).join('')}</div></div><div class="pair-person"><div class="pair-person-title">الطرف الثاني</div><div class="q-options compact">${shortOptions.map(([v,l])=>`<label><input type="radio" name="r_B_${q.id}" value="${v}"><span>${esc(l)}</span></label>`).join('')}</div></div></div></div>`).join('');
+  $('#needsInputs').innerHTML=`<div class="grid"><div class="field"><label for="need_A">الطرف الأول: ما الذي تحتاجه الآن؟ (اختياري)</label><textarea id="need_A" placeholder="احتياج أو خطوة عملية..."></textarea></div><div class="field"><label for="need_B">الطرف الثاني: ما الذي تحتاجه الآن؟ (اختياري)</label><textarea id="need_B" placeholder="احتياج أو خطوة عملية..."></textarea></div></div>`;
+  $('#readinessNotice').textContent='كل طرف يجيب عن استعداده هو. لا تجيب عن نية الطرف الآخر. ستظهر الإجابتان للطرفين في التقرير.';
+ }
+}
+function updateModeUI(){
+ state.mode=getVal('assessmentMode')||'individual';
+ $('#jointConsentNote').classList.toggle('hidden',state.mode!=='joint');$('#jointConsentLine').classList.toggle('hidden',state.mode!=='joint');
+ $('#adultConfirmText').textContent=state.mode==='joint'?'نؤكد أن عمر كل واحد منا 18 عامًا أو أكثر.':'أؤكد أن عمري 18 عامًا أو أكثر.';
+ $('#deviceSafeText').textContent=state.mode==='joint'?'نستخدم جهازًا آمنًا، ولا يوجد شخص آخر قد يعرّض أي طرف للخطر إذا رأى الإجابات أو التقرير.':'أستخدم جهازًا آمنًا بالنسبة لي، ولا يوجد شخص قد يعرّضني للخطر إذا رأى إجاباتي أو هذا التقرير.';
+}
+function showStep(n){state.step=n;for(let i=0;i<=5;i++)$('#step'+i).classList.toggle('hidden',i!==n);const names=['طريقة الاستكشاف والسياق','فحص الأمان','جودة العلاقة','السياق النفسي والشخصي','الاستعداد للإصلاح','التقرير النهائي'];$('#stepName').textContent=names[n];$('#stepCount').textContent=`المرحلة ${n+1} من 6`;$$('#stepper .stepdot').forEach((d,i)=>d.classList.toggle('done',i<=n));window.scrollTo({top:0,behavior:'smooth'});}
+function calcDomains(person='A'){
+ return domainsForStage().map(d=>{const vals=d.items.map((_,i)=>{const v=getVal(`rel_${person}_${d.key}_${i}`);return v&&v!=='na'?Number(v):null}).filter(v=>v!==null);const avg=vals.length?vals.reduce((a,b)=>a+b,0)/vals.length:null;return {key:d.key,title:d.title,count:vals.length,total:d.items.length,pct:avg===null?null:Math.round((avg-1)/4*100),avg};});
+}
+function collectSafetyIndividual(){return Object.fromEntries(safetyQs.map(q=>[q.id,getVal(q.id)||'skip']));}
+function collectHealth(person){return {conditions:getChecks('condition_'+person),status:$('#status_'+person)?.value||'لم أحدد / أفضل عدم الإجابة',support:$('#support_'+person)?.value||'لم أحدد / أفضل عدم الإجابة',impact:$('#impact_'+person)?.value||'لم أحدد / أفضل عدم الإجابة',acute:$('#acute_'+person)?.value||'skip'};}
+function collectReadiness(person){return Object.fromEntries(readinessQs.map(q=>[q.id,getVal(`r_${person}_${q.id}`)||'unknown']));}
+function startAssessment(){
+ state.mode=getVal('assessmentMode')||'individual';state.genderA=$('#selfGender').value;state.genderB=$('#partnerGender').value;state.stage=$('#stage').value;state.duration=$('#duration').value;
+ if(!state.genderA||!state.genderB){alert('اختر النوع لك وللطرف الآخر: ذكر أو أنثى.');return;}
+ if(!$('#adultConfirm').checked){alert(state.mode==='joint'?'يجب تأكيد أن عمر الطرفين 18 عامًا أو أكثر.':'يجب تأكيد أن عمرك 18 عامًا أو أكثر.');return;}
+ if(!$('#deviceSafe').checked){alert('لا تبدأ إلا من جهاز لا يعرّض سلامتك أو خصوصيتك للخطر.');return;}
+ if(state.mode==='joint'&&!$('#jointConsent').checked){alert('يجب أن يوافق الطرفان صراحة على مشاركة الإجابات والتقرير.');return;}
+ state.startedAt=new Date().toISOString();state.safetyStopped=false;state.jointSafetyPassed=false;
+ if(state.mode==='individual')renderSafetyIndividual();else renderJointSafety();
+ renderRatingQuestions();renderGenderContext();renderHealth();renderReadiness();showStep(1);
+}
+function validateIndividualSafety(){const missing=safetyQs.filter(q=>!getVal(q.id));if(missing.length){alert('يمكنك اختيار «أفضل عدم الإجابة» للأسئلة التي لا ترغب في الإجابة عنها، ثم المتابعة.');document.getElementById(missing[0].id).scrollIntoView({behavior:'smooth',block:'center'});return false;}return true;}
+function answerContext(person){return getChecks('context_'+person);}
+function makeDomainText(p){if(p===null)return 'لا توجد إجابات كافية لعرض هذا المجال.';if(p>=80)return 'نقطة قوة نسبية في الإجابات؛ حافظا عليها وناقشاها.';if(p>=60)return 'توجد مؤشرات إيجابية مع بعض المساحات التي تستحق الحوار.';if(p>=40)return 'هذا المجال يحتاج إلى اهتمام وحوار واضح وخطوات عملية.';return 'هذا المجال يستحق وقفة جادة وفهمًا أعمق لما يحدث؛ لا تتجاهل أثره.';}
+function pctLabel(p){return p===null?'إجابات غير كافية':p+'% وصفية';}
+function recommendationsForDomains(domains){const low=domains.filter(d=>d.pct!==null&&d.pct<40);const mid=domains.filter(d=>d.pct!==null&&d.pct>=40&&d.pct<60);if(low.length)return {title:'أولوية لمعالجة مجالات محددة',text:'اختارا مجالًا أو مجالين من القائمة وسمّيا سلوكًا محددًا يحتاج إلى تغيير. لا تنتقلا إلى وعود عامة؛ اتفقا على فعل قابل للملاحظة وطريقة آمنة لمراجعة استمراره.'};if(mid.length)return {title:'حوار منظم وخطوات صغيرة',text:'توجد جوانب تحتاج إلى تحسين. خصصا وقتًا قصيرًا للحوار حول موضوع واحد في كل مرة، وكررا المراجعة بدل محاولة حل كل شيء في جلسة واحدة.'};return {title:'تعزيز نقاط القوة ومراجعة الاحتياجات',text:'الإجابات المتاحة تشير إلى جوانب إيجابية. حافظا على الحدود والاحترام والوضوح، ولا تعتبرَا النتيجة ضمانًا لنجاح العلاقة أو غياب المشكلات.'};}
+function stagePath(){if(state.stage==='dating')return '<ul class="bullet"><li>وضّحا نية العلاقة ومستوى الالتزام المتوقع.</li><li>ناقشا الحدود والخصوصية والغيرة والتواصل مع الأصدقاء والأسرة.</li><li>لا تتجاهلا اختلافًا جوهريًا في القيم أو المستقبل على أمل أن يختفي تلقائيًا.</li></ul>';if(state.stage==='engaged')return '<ul class="bullet"><li>لا تتسرعا في الزواج قبل مناقشة السكن والمال والديون والعمل والإنجاب والأدوار وتدخل الأهل.</li><li>اكتبا الاتفاقات العملية المهمة، واتركا مساحة لتعديلها.</li><li>يمكن أن يساعد التثقيف أو الإرشاد قبل الزواج على تنظيم الحوار، بشرط غياب العنف أو السيطرة القسرية.</li></ul>';if(state.stage==='married')return '<ul class="bullet"><li>اختارا موضوعًا يوميًا محددًا: توزيع المسؤوليات، الإنفاق، الأبناء، أو وقت العلاقة.</li><li>استخدما اجتماعًا أسبوعيًا قصيرًا لمراجعة الاحتياجات والالتزامات دون محاسبة مهينة.</li><li>عند استمرار النزاع أو تدهور الحميمية، اطلبا دعمًا مهنيًا مناسبًا إذا كان الحوار آمنًا للطرفين.</li></ul>';return '<ul class="bullet"><li>تحتاج إعادة البناء إلى اعتراف واضح بالضرر وتحمل مسؤولية دون لوم الطرف المتأذي.</li><li>راقبا التغير السلوكي المستمر، لا الاعتذار أو الوعود وحدها.</li><li>احترما حق كل طرف في التريث أو الرفض أو المغادرة؛ العودة ليست واجبًا.</li></ul>';}
+function collectIndividual(){
+ const safety=collectSafetyIndividual(),health=collectHealth('A');
+ const partnerConditions=getChecks('condition_partner');
+ state.answers={mode:'individual',stage:state.stage,genderA:state.genderA,genderB:state.genderB,duration:state.duration,safety,domains:calcDomains('A'),contextA:answerContext('A'),healthA:health,partnerConditions,partnerStatus:$('#partnerStatus')?.value||'لا أعرف / أفضل عدم الإجابة',partnerImpact:$('#partnerImpact')?.value||'لا أعرف / أفضل عدم الإجابة',readiness:collectReadiness('A'),needA:$('#need_A').value.trim(),startedAt:state.startedAt};
+ renderIndividualReport();
+}
+function collectJoint(){
+ const people={};['A','B'].forEach(p=>people[p]={domains:calcDomains(p),context:answerContext(p),health:collectHealth(p),readiness:collectReadiness(p),need:$('#need_'+p).value.trim()});
+ state.answers={mode:'joint',stage:state.stage,genderA:state.genderA,genderB:state.genderB,duration:state.duration,people,jointSafetyPassed:state.jointSafetyPassed,startedAt:state.startedAt};renderJointReport();
+}
+function domainCards(domains){return `<div class="domain-grid">${domains.map(d=>`<div class="domain-card"><div class="domain-top"><h3>${esc(d.title)}</h3><span class="pill ${d.pct===null?'blue':d.pct>=75?'green':d.pct>=50?'blue':'amber'}">${pctLabel(d.pct)}</span></div><div class="bar"><span style="width:${d.pct===null?0:d.pct}%"></span></div><p>${esc(makeDomainText(d.pct))}</p><p class="smallprint">إجابات ${d.count} من ${d.total}</p></div>`).join('')}</div>`;}
+function readinessSummary(r){const vals=Object.values(r);const yes=vals.filter(v=>v==='yes').length,part=vals.filter(v=>v==='part').length,no=vals.filter(v=>v==='no').length,known=vals.filter(v=>v!=='unknown').length;return {yes,part,no,known,pct:known?Math.round((yes+part*.5)/known*100):null};}
+function healthSummary(h,label){return `<div class="report-block"><h3>${label} • السياق النفسي والصحي</h3><p><strong>حالات ذكرها الشخص عن نفسه:</strong> ${h.conditions.length?h.conditions.map(esc).join('، '):'لم يذكر / تخطى القسم'}</p><p><strong>الوضع الحالي:</strong> ${esc(h.status)} • <strong>الدعم:</strong> ${esc(h.support)} • <strong>الأثر على العلاقة:</strong> ${esc(h.impact)}</p><p><strong>أزمة نفسية حادة:</strong> ${esc(h.acute==='yes'?'ذكر وجود أزمة':h.acute==='no'?'لم يذكر وجود أزمة':h.acute==='unsure'?'غير متأكد':'لم يحدد')}</p><div class="callout"><strong>قراءة مسؤولة:</strong> التشخيص لا يساوي الخطر ولا يحدد أهلية الشخص للعلاقة. انظروا إلى الأعراض الحالية وتأثيرها الوظيفي والسلوك وتحمل المسؤولية والاستجابة للدعم. لا تُستخدم هذه الإجابات لتشخيص أي طرف.</div></div>`;}
+function renderIndividualReport(){
+ $('#step5 .report-print-header h1').textContent='عافية في العلاقات | تقرير الاستكشاف الفردي';$('#step5 .report-print-header p').textContent='تقرير خاص يعكس إجاباتك أنت فقط — ليس تشخيصًا أو توصية آلية بالانفصال';$('#step5 .section-head h2').textContent='تقريرك الاستكشافي الفردي';$('#step5 .section-head p').textContent='هذا التقرير يعكس وجهة نظرك أنت فقط؛ لا يمثل تقييمًا للطرف الآخر.';
+ const a=state.answers,yes=safetyQs.filter(q=>a.safety[q.id]==='yes').map(q=>q.id),dangerNow=a.safety.s_now==='yes';
+ const serious=['s_phys','s_sex','s_choke','s_stalk'];const coercive=['s_control','s_humiliate','s_fear'];const seriousFlag=yes.some(x=>serious.includes(x)),controlFlag=yes.some(x=>coercive.includes(x)),unknownSafety=safetyQs.some(q=>a.safety[q.id]==='unsure'||a.safety[q.id]==='skip');
+ const low=a.domains.filter(d=>d.pct!==null&&d.pct<40),mid=a.domains.filter(d=>d.pct!==null&&d.pct>=40&&d.pct<60);let headline,desc,tone;
+ if(dangerNow){headline='الأمان الفوري هو الأولوية الآن';desc='أشرت إلى وجود خطر مباشر أو تهديد وشيك. لا تحتاج إلى إكمال أي تحليل للعلاقة قبل طلب مساعدة آمنة.';tone='danger';}
+ else if(seriousFlag){headline='توجد مؤشرات تستحق دعمًا متخصصًا وخطة أمان';desc='إجاباتك تشير إلى سلوك يتجاوز الخلاف المعتاد. الأولوية للحماية والدعم الفردي، وليس جلسة مصالحة مشتركة.';tone='danger';}
+ else if(controlFlag){headline='توجد مؤشرات خوف أو سيطرة تحتاج إلى مراجعة جادة';desc='لا تعتبر الخوف من رد الفعل أو التحكم القسري مجرد اختلاف في الطباع. اطلب دعمًا فرديًا من جهة موثوقة.';tone='warning';}
+ else if(unknownSafety){headline='الأمان يحتاج إلى توضيح قبل الحكم على بقية العلاقة';desc='بعض إجابات الأمان غير مؤكدة أو لم تُجب عنها. عدم الإجابة لا يثبت وجود الخطر ولا غيابه.';tone='warning';}
+ else if(low.length){headline='توجد مجالات تحتاج إلى معالجة جادة';desc='ظهرت مساحات ضعيفة نسبيًا. هذا لا يعني أن الانفصال هو القرار الصحيح تلقائيًا؛ لكنه يدعو إلى فهم النمط واتخاذ خطوات واضحة.';tone='warning';}
+ else if(mid.length){headline='العلاقة تحتاج إلى حوار منظم';desc='توجد جوانب إيجابية وأخرى تحتاج إلى تحسين. حدّد مجالًا أو مجالين وخطوات قابلة للملاحظة.';tone='normal';}
+ else{headline='ظهرت نقاط قوة في إجاباتك';desc='تشير الإجابات المتاحة إلى جوانب إيجابية، لكنها ليست شهادة بأن العلاقة صحية بالكامل ولا ضمانًا لاستمرارها.';tone='normal';}
+ let h=`<div class="result-banner ${tone}"><span class="pill ${tone==='danger'?'red':tone==='warning'?'amber':'green'}">${tone==='danger'?'أولوية أمان':tone==='warning'?'تحتاج انتباهًا':'استكشاف عام'}</span><h2>${esc(headline)}</h2><p>${esc(desc)}</p></div>`;
+ h+=`<div class="report-block"><h3>ملخص السياق</h3><p><strong>مرحلة العلاقة:</strong> ${esc(stageNames[a.stage])}</p><p><strong>نوعك:</strong> ${esc(a.genderA)} • <strong>نوع الطرف الآخر:</strong> ${esc(a.genderB)} • <strong>المدة:</strong> ${esc(a.duration||'لم تحدد')}</p><p><strong>ضغوط سياقية ذكرتها:</strong> ${a.contextA.length?a.contextA.map(esc).join('، '):'لم تحدد'}</p><p class="smallprint">هذا التقرير يعكس روايتك أنت فقط، ولا يمثل تقييمًا للطرف الآخر.</p></div>`;
+ h+=`<div class="report-block"><h3>خريطة مجالات العلاقة</h3><p>الدرجات وصفية محسوبة من متوسط الإجابات الموجبة على الأسئلة المتاحة فقط، وليست معيارًا علميًا أو درجة كلية للعلاقة.</p>${domainCards(a.domains)}</div>`;
+ if(seriousFlag||controlFlag||dangerNow){h+=`<div class="callout red"><strong>خطوة حماية:</strong> لا تواجه الطرف الآخر بشأن إجاباتك إذا كان ذلك قد يزيد الخطر. اطلب دعمًا فرديًا وخطة أمان من جهاز آمن. لا تجعل العلاج المشترك الخطوة الأولى عند وجود سيطرة أو عنف.</div>`;}
+ if(dangerNow){h+=`<div class="report-block"><h3>ماذا تفعل الآن؟</h3><ul class="bullet"><li>ضع سلامتك الفورية قبل استكمال العلاقة أو اتخاذ قرار معلن.</li><li>تواصل مع شخص تثق به أو جهة حماية أو طوارئ محلية من جهاز آمن.</li><li>تجنب المواجهة المنفردة أو مشاركة التقرير مع الشخص الذي تخشاه.</li><li>إذا حدث خنق أو اعتداء جنسي أو إصابة، اطلب تقييمًا طبيًا عاجلًا.</li></ul></div>`;}
+ else if(seriousFlag||controlFlag){h+=`<div class="report-block"><h3>المسار الأكثر أمانًا</h3><ul class="bullet"><li>اطلب دعمًا فرديًا متخصصًا لفهم الخيارات وخطة السلامة.</li><li>لا تجعل جلسة الإصلاح المشتركة الخطوة الأولى عند وجود خوف أو سيطرة أو عنف.</li><li>قد يكون الابتعاد أو الانفصال خيارًا يستحق التفكير، مع تخطيط يحميك.</li></ul></div>`;}
+ else {const rec=recommendationsForDomains(a.domains);h+=`<div class="report-block"><h3>${rec.title}</h3><p>${rec.text}</p>${stagePath()}</div>`;}
+ const r=readinessSummary(a.readiness);h+=`<div class="report-block"><h3>الاستعداد للإصلاح كما تراه أنت</h3><p>نعم: ${r.yes} • جزئيًا: ${r.part} • لا: ${r.no} • غير معروف: ${5-r.known}</p><p>${r.pct===null?'لا توجد معلومات كافية.':r.pct>=75?'ترى مؤشرات جيدة على الاستعداد؛ اختبرها بالأفعال واستمرارها.':r.pct>=45?'الاستعداد يبدو جزئيًا ويحتاج إلى اتفاقات واضحة.':'لا ترى حاليًا استعدادًا كافيًا أو لا تملك معلومات كافية. لا تتحمل وحدك مسؤولية إصلاح العلاقة.'}</p></div>`;
+ h+=healthSummary(a.healthA,'إجاباتك');
+ if(a.partnerConditions.length)h+=`<div class="report-block"><h3>معلومة صرّح بها الطرف الآخر</h3><p>${a.partnerConditions.map(esc).join('، ')}</p><p>${esc(a.partnerStatus)} • ${esc(a.partnerImpact)}</p><p class="smallprint">هذه معلومة منقولة كما ذكرتها، وليست تقييمًا أو تشخيصًا للطرف الآخر.</p></div>`;
+ if(a.healthA.acute==='yes'||a.healthA.acute==='unsure')h+=`<div class="callout amber"><strong>دعم نفسي عاجل:</strong> إذا كانت هناك خطورة قريبة على النفس أو الآخرين أو فقدان القدرة على الحفاظ على السلامة، تواصل مع الطوارئ المحلية أو أقرب قسم طوارئ أو مختص مؤهل.</div>`;
+ if(a.needA)h+=`<div class="report-block"><h3>ما الذي تحتاجه الآن؟</h3><p>${esc(a.needA).replace(/\n/g,'<br>')}</p></div>`;
+ h+=`<div class="report-block"><h3>أسئلة للتأمل</h3><ul class="bullet"><li>لو اختفى خوفي من الوحدة أو خسارة العلاقة، هل سأختار الاستمرار؟</li><li>هل أقيّم العلاقة كما هي الآن أم كما أتمنى أن تصبح؟</li><li>هل أستطيع قول «لا» ووضع حدود دون خوف؟</li><li>هل التغيير متبادل ومستمر أم أنني وحدي أحاول؟</li></ul></div>`;
+ h+=`<div class="report-block"><h3>حدود التقرير</h3><p>النتائج وصفية وغير مقننة. لا تشخص اضطرابات نفسية، ولا تتنبأ بالاستمرار أو الطلاق، ولا تُستخدم لإثبات إساءة أو نفيها قانونيًا. لا تجعل التشخيص النفسي وحده مؤشرًا أحمر.</p><p class="smallprint">تم إنشاء التقرير محليًا في ${new Date().toLocaleString('ar-EG')} • عافية في العلاقات — الإصدار 2.0</p></div>`;
+ $('#reportContent').innerHTML=h;
+}
+function compareLabel(a,b){if(a===null||b===null)return 'بيانات غير كافية للمقارنة';const d=Math.abs(a-b);if(d<=10)return 'تقارب نسبي في وجهة النظر';if(d<=20)return 'فارق ملحوظ يستحق الحوار';return 'فارق واضح في إدراك هذا المجال';}
+function renderJointReport(){
+ $('#step5 .report-print-header h1').textContent='عافية في العلاقات | التقرير المشترك للطرفين';$('#step5 .report-print-header p').textContent='تقرير مشترك يوضح إجابات كل طرف والفروق بين وجهتي النظر';$('#step5 .section-head h2').textContent='تقرير العلاقة المشترك';$('#step5 .section-head p').textContent='إجابات الطرفين وملخصاتهما ظاهرة هنا للطرفين بموافقتهما.';
+ const a=state.answers.people.A,b=state.answers.people.B;const diffs=a.domains.map((d,i)=>({a:d,b:b.domains[i],gap:d.pct===null||b.domains[i].pct===null?null:Math.abs(d.pct-b.domains[i].pct)}));
+ const lowBoth=diffs.filter(x=>x.a.pct!==null&&x.b.pct!==null&&x.a.pct<50&&x.b.pct<50);const majorGap=diffs.filter(x=>x.gap!==null&&x.gap>20);
+ let headline='خريطة مشتركة لفهم نقاط الاتفاق والاختلاف',desc='التقرير يعرض وجهتي نظركما جنبًا إلى جنب. الاختلاف بين الإجابتين ليس دليلًا على أن أحدكما يكذب أو أن الآخر على حق؛ بل هو دعوة لفهم التجربة من زاويتين.',tone='normal';
+ if(lowBoth.length){headline='هناك مجالات مشتركة تحتاج إلى عناية واضحة';desc='أشار الطرفان إلى صعوبات في مجال أو أكثر. اتفقا على خطوات صغيرة قابلة للملاحظة، واطلبا دعمًا متخصصًا إذا استمرت الصعوبات وكان الحوار آمنًا للطرفين.';tone='warning';}
+ else if(majorGap.length){headline='تظهر فجوات في إدراك بعض جوانب العلاقة';desc='توجد مجالات يصفها كل طرف بصورة مختلفة بوضوح. لا تحاولا إقناع أحدكما بأن تجربته غير صحيحة؛ ابدآ بسؤال كل طرف عمّا تعنيه الإجابة بالنسبة له وما المواقف التي يستند إليها.';tone='warning';}
+ let h=`<div class="result-banner ${tone}"><span class="pill ${tone==='warning'?'amber':'green'}">تقرير مشترك • إجابات الطرفين ظاهرة</span><h2>${headline}</h2><p>${desc}</p></div>`;
+ h+=`<div class="report-block"><h3>سياق الجلسة المشتركة</h3><p><strong>المرحلة:</strong> ${esc(stageNames[state.stage])} • <strong>الطرف الأول:</strong> ${esc(state.genderA)} • <strong>الطرف الثاني:</strong> ${esc(state.genderB)}</p><p><strong>مدة العلاقة:</strong> ${esc(state.duration||'لم تحدد')}</p><p class="smallprint">أجرى كل طرف فحص أمان فرديًا قبل المتابعة. اجتياز الفحص المبدئي لا يثبت غياب العنف أو السيطرة ولا يغني عن التقييم الفردي عند وجود قلق.</p></div>`;
+ h+=`<div class="report-block"><h3>مقارنة مجالات العلاقة</h3><p>النسب وصفية مستمدة من الإجابات التي أدخلها كل طرف. الفارق يقيس اختلاف نمط الإجابة فقط، وليس درجة علمية للتوافق ولا دليلًا على من هو الصحيح.</p>`;
+ h+=diffs.map(x=>`<div class="domain-card" style="margin:10px 0"><div class="domain-top"><h3>${esc(x.a.title)}</h3><span class="pill ${x.gap===null?'blue':x.gap<=10?'green':x.gap<=20?'amber':'red'}">${x.gap===null?'غير كافٍ':`فارق ${x.gap} نقطة`}</span></div><div class="compare-grid"><div class="compare-cell"><strong>الطرف الأول</strong><span>${pctLabel(x.a.pct)}</span><div class="bar"><span style="width:${x.a.pct??0}%"></span></div><small class="smallprint">${makeDomainText(x.a.pct)}</small></div><div class="compare-cell"><strong>الطرف الثاني</strong><span>${pctLabel(x.b.pct)}</span><div class="bar"><span style="width:${x.b.pct??0}%"></span></div><small class="smallprint">${makeDomainText(x.b.pct)}</small></div></div><div class="gap-label">${compareLabel(x.a.pct,x.b.pct)} • عدد الإجابات: ${x.a.count}/${x.a.total} و${x.b.count}/${x.b.total}</div></div>`).join('');
+ h+='</div>';
+ h+=`<div class="report-block"><h3>السياقات الاجتماعية التي اختارها كل طرف</h3><div class="compare-grid"><div class="compare-cell"><strong>الطرف الأول • ${esc(state.genderA)}</strong><p>${a.context.length?a.context.map(esc).join('، '):'لم يحدد ضغوطًا سياقية'}</p></div><div class="compare-cell"><strong>الطرف الثاني • ${esc(state.genderB)}</strong><p>${b.context.length?b.context.map(esc).join('، '):'لم يحدد ضغوطًا سياقية'}</p></div></div></div>`;
+ h+=healthSummary(a.health,'الطرف الأول');h+=healthSummary(b.health,'الطرف الثاني');
+ const ra=readinessSummary(a.readiness),rb=readinessSummary(b.readiness);
+ h+=`<div class="report-block"><h3>الاستعداد للإصلاح: وجهتا نظر</h3><div class="compare-grid"><div class="compare-cell"><strong>الطرف الأول</strong><span>${ra.pct===null?'بيانات غير كافية':ra.pct+'% من الإجابات الموزونة الوصفية'}</span><p>نعم ${ra.yes} • جزئيًا ${ra.part} • لا ${ra.no}</p></div><div class="compare-cell"><strong>الطرف الثاني</strong><span>${rb.pct===null?'بيانات غير كافية':rb.pct+'% من الإجابات الموزونة الوصفية'}</span><p>نعم ${rb.yes} • جزئيًا ${rb.part} • لا ${rb.no}</p></div></div><p class="smallprint">هذه النسب ليست مقياسًا مقننًا للجاهزية؛ إنها تلخيص لوجهة نظر كل طرف فقط.</p></div>`;
+ const rec=lowBoth.length?{title:'المسار المقترح: إصلاح منظم مع متابعة',text:'اختارا مجالًا واحدًا أو اثنين ظهرا منخفضين لدى الطرفين. اكتبوا: السلوك المحدد، أثره، ما الذي يحتاجه كل طرف، والتغيير الذي يمكن ملاحظته خلال فترة متفق عليها. إذا تكرر التعثر، يمكن التفكير في مختص علاقات مؤهل بشرط الأمان وغياب السيطرة أو العنف.'}:majorGap.length?{title:'المسار المقترح: فهم الفجوات قبل اتخاذ قرار',text:'ابدآ بالمجالات ذات الفروق الكبيرة. امنحوا كل طرف وقتًا لشرح تجربة محددة دون مقاطعة أو تكذيب. لخص كل طرف ما فهمه قبل الرد. لا تحسموا قرار الزواج أو الانفصال بناءً على مقارنة رقمية وحدها.'}:{title:'المسار المقترح: تثبيت نقاط القوة',text:'اتفقا على عادة تواصل قصيرة، وراجعَا الاحتياجات والحدود والاتفاقات بشكل دوري. يمكن استخدام هذا التقرير كنقطة بداية للحوار وليس كحكم نهائي.'};
+ h+=`<div class="report-block"><h3>${rec.title}</h3><p>${rec.text}</p>${stagePath()}</div>`;
+ h+=`<div class="report-block"><h3>طريقة حوار عملية من أربع خطوات</h3><ol class="bullet"><li><strong>وصف:</strong> اذكر موقفًا محددًا دون وصف شخصية الطرف الآخر.</li><li><strong>أثر:</strong> اشرح كيف أثر الموقف عليك أو على العلاقة.</li><li><strong>احتياج:</strong> قل ما تحتاجه بوضوح واحترام.</li><li><strong>طلب قابل للملاحظة:</strong> اقترح خطوة محددة يمكن مراجعتها لاحقًا.</li></ol></div>`;
+ h+=`<div class="report-block"><h3>حدود التقرير المشترك</h3><p>هذه أداة استكشافية من إعداد عافية وغير مقننة. في وضع المشاركة، قد يؤثر اطلاع كل طرف على إجابة الآخر في الإجابات التالية؛ لذلك لا تُعامل المقارنة كقياس مستقل أو اختبار علمي للتوافق. لا تتنبأ بالطلاق أو نجاح الزواج ولا تشخّص اضطرابًا. وجود عنف أو تهديد أو إكراه أو سيطرة أو خوف من الانتقام يجعل التقييم المشترك غير مناسب؛ اطلبا دعمًا فرديًا متخصصًا.</p><p class="smallprint">تم إنشاء التقرير محليًا في ${new Date().toLocaleString('ar-EG')} • عافية في العلاقات — الإصدار 2.0</p></div>`;
+ $('#reportContent').innerHTML=h;
+}
+function buildReport(){if(state.safetyStopped){renderJointSafetyStop();return;}if(state.mode==='individual')collectIndividual();else collectJoint();showStep(5);}
+function reportText(){return `عافية في العلاقات | الإصدار 2.0\n${new Date().toLocaleString('ar-EG')}\n\n${$('#reportContent').innerText}\n\nتنبيه: أداة استكشافية غير مقننة؛ لا تشخّص ولا تتنبأ باستمرار العلاقة أو الانفصال. في وجود عنف أو إكراه أو تهديد، تكون السلامة والدعم الفردي أولًا.`;}
+function downloadReport(){const blob=new Blob([reportText()],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='AAFIYA_Relationship_Report_v2.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function clearAnswers(){if(!confirm('هل تريد مسح كل الإجابات والبدء من جديد؟ لا يمكن التراجع عن ذلك.'))return;state.safety={individual:{},A:{},B:{}};state.participants={A:{ratings:{},context:[],conditions:[],status:'',support:'',impact:'',acute:'skip',readiness:{},need:''},B:{ratings:{},context:[],conditions:[],status:'',support:'',impact:'',acute:'skip',readiness:{},need:''}};state.answers={};state.startedAt=null;state.safetyStopped=false;state.jointSafetyPassed=false;$$('input[type=radio],input[type=checkbox]').forEach(x=>x.checked=false);$$('select').forEach(x=>x.selectedIndex=0);$$('textarea').forEach(x=>x.value='');$('#reportContent').innerHTML='';updateModeUI();showStep(0);}
+function bindDialog(open,dialog,close){$(open).addEventListener('click',()=>$(dialog).showModal());$(close).addEventListener('click',()=>$(dialog).close());}
+function init(){
+ updateModeUI();$$('input[name="assessmentMode"]').forEach(x=>x.addEventListener('change',updateModeUI));
+ $('#startBtn').addEventListener('click',startAssessment);
+ $('#safetyContinueBtn').addEventListener('click',()=>{if(state.mode==='individual'){if(!validateIndividualSafety())return;state.safety.individual=collectSafetyIndividual();}else if(!state.jointSafetyPassed)return;showStep(2);});
+ $$('[data-back]').forEach(b=>b.addEventListener('click',()=>showStep(Number(b.dataset.back))));
+ $$('[data-next]').forEach(b=>b.addEventListener('click',()=>{if(Number(b.dataset.next)===3){}showStep(Number(b.dataset.next));}));
+ $('#generateBtn').addEventListener('click',buildReport);
+ $('#printBtn').addEventListener('click',()=>window.print());$('#downloadBtn').addEventListener('click',downloadReport);
+ $('#restartBtn').addEventListener('click',()=>{if(confirm('بدء استكشاف جديد؟ سيتم حذف إجابات الجلسة الحالية.'))clearAnswers();});$('#clearBtn').addEventListener('click',clearAnswers);
+ bindDialog('#openPrivacy','#privacyDialog','#closePrivacy');bindDialog('#sourcesBtn','#sourcesDialog','#closeSources');
+}
+init();
+})();
+</script>
+
+<div class="aafiya-theme-dock no-print" dir="rtl">
+ <button class="aafiya-theme-trigger" id="aafiyaThemeTrigger" type="button" aria-expanded="false" aria-controls="aafiyaThemeMenu" aria-label="تغيير ألوان المنصة">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2a8.8 8.8 0 1 0 0 17.6h1.2a2.1 2.1 0 0 0 1.55-3.52 1.35 1.35 0 0 1 1-2.28h1.08A4.95 4.95 0 0 0 21.8 10C21.8 6.25 17.42 3.2 12 3.2Z" stroke="currentColor" stroke-width="1.6"/><circle cx="7.6" cy="10" r="1.2" fill="currentColor"/><circle cx="11.2" cy="7.2" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.1" r="1.2" fill="currentColor"/></svg>
+  <span>لوحة الألوان</span>
+ </button>
+ <div class="aafiya-theme-menu" id="aafiyaThemeMenu" hidden>
+  <p class="aafiya-theme-menu-title">اختر اللون الأقرب لراحتك</p>
+  <div class="aafiya-theme-options">
+   <button class="aafiya-theme-option" type="button" data-aafiya-theme-choice="sage" aria-pressed="false"><span class="aafiya-swatches"><i style="background:#47745d"></i><i style="background:#dfeadf"></i><i style="background:#f1f5ef"></i></span><span>حديقة هادئة</span></button>
+   <button class="aafiya-theme-option" type="button" data-aafiya-theme-choice="ocean" aria-pressed="false"><span class="aafiya-swatches"><i style="background:#527f91"></i><i style="background:#dceaf0"></i><i style="background:#eef4f7"></i></span><span>نسيم بحري</span></button>
+   <button class="aafiya-theme-option" type="button" data-aafiya-theme-choice="lavender" aria-pressed="false"><span class="aafiya-swatches"><i style="background:#796d96"></i><i style="background:#e8e3f0"></i><i style="background:#f3f1f8"></i></span><span>لافندر هادئ</span></button>
+   <button class="aafiya-theme-option" type="button" data-aafiya-theme-choice="peach" aria-pressed="false"><span class="aafiya-swatches"><i style="background:#b17d65"></i><i style="background:#f2e1d7"></i><i style="background:#faf2ed"></i></span><span>دفء خوخي</span></button>
+   <button class="aafiya-theme-option" type="button" data-aafiya-theme-choice="sand" aria-pressed="false"><span class="aafiya-swatches"><i style="background:#8b8968"></i><i style="background:#e8e6d8"></i><i style="background:#f4f1e7"></i></span><span>رمال ناعمة</span></button>
+  </div>
+  <small class="aafiya-theme-help">يتذكر المتصفح اختيارك على هذا الجهاز في جميع منصات عافية.</small>
+ </div>
+</div>
+<script id="aafiya-global-theme-script">
+(function(){
+ 'use strict';
+ var storageKey='aafiya_global_theme_v1';
+ var allowed=['sage','ocean','lavender','peach','sand'];
+ var root=document.documentElement;
+ var trigger=document.getElementById('aafiyaThemeTrigger');
+ var menu=document.getElementById('aafiyaThemeMenu');
+ var options=Array.prototype.slice.call(document.querySelectorAll('[data-aafiya-theme-choice]'));
+ var meta=document.querySelector('meta[name="theme-color"]');
+ var colorMap={sage:'#f1f5ef',ocean:'#eef4f7',lavender:'#f3f1f8',peach:'#faf2ed',sand:'#f4f1e7'};
+ function applyTheme(name,save){
+  if(allowed.indexOf(name)===-1) return;
+  root.setAttribute('data-aafiya-theme',name);
+  options.forEach(function(button){button.setAttribute('aria-pressed',String(button.getAttribute('data-aafiya-theme-choice')===name));});
+  if(meta) meta.setAttribute('content',colorMap[name]);
+  if(save){try{localStorage.setItem(storageKey,name);}catch(error){}}
+ }
+ function closeMenu(){if(menu){menu.hidden=true;}if(trigger){trigger.setAttribute('aria-expanded','false');}}
+ if(!trigger||!menu) return;
+ trigger.addEventListener('click',function(){var open=menu.hidden;menu.hidden=!open;trigger.setAttribute('aria-expanded',String(open));});
+ options.forEach(function(button){button.addEventListener('click',function(){applyTheme(button.getAttribute('data-aafiya-theme-choice'),true);closeMenu();});});
+ document.addEventListener('click',function(event){if(!event.target.closest('.aafiya-theme-dock')) closeMenu();});
+ document.addEventListener('keydown',function(event){if(event.key==='Escape') closeMenu();});
+ var initial='';
+ try{initial=localStorage.getItem(storageKey)||'';}catch(error){}
+ if(allowed.indexOf(initial)===-1) initial=document.body.getAttribute('data-aafiya-default')||'sage';
+ applyTheme(initial,false);
+})();
+</script>
+
+</body>
+</html>
